@@ -59,6 +59,21 @@ def hook_png(text, path):
 inputs = ['-i', f'{work}/video.mp4']
 fc = []; last = '[0:v]'
 lines_all = list(job.get('lines', []))
+if job.get('auto_lyrics'):
+    import re
+    al = json.load(open(os.path.join(ROOT, '..', 'falling-into-you', 'lines.json')))['lines']
+    ss = job['song_start']; lines_all = []
+    al = [l for l in al if not re.search('[а-яА-Я]', l['text'])]
+    for i, l in enumerate(al):
+        a, b = l['start'] - ss, l['end'] - ss
+        nxt = al[i+1]['start'] - ss if i+1 < len(al) else b + 0.5
+        b = min(max(b + 0.3, b), nxt)
+        if b <= 0.1 or a >= total - 0.3: continue
+        t = l['text'].strip().rstrip(',')
+        if len(t) > 22 and ', ' in t: t = t.replace(', ', ',\n', 1)
+        elif len(t) > 22:
+            w = t.split(); h = len(w)//2; t = ' '.join(w[:h]) + '\n' + ' '.join(w[h:])
+        lines_all.append({'t0': round(max(0, a - 0.05), 2), 't1': round(min(total, b), 2), 'text': t.lower()})
 if job.get('hook'):
     lines_all.insert(0, {'t0': 0, 't1': None, 'text': job['hook'], 'hook': True})
 for k, ln in enumerate(lines_all):
