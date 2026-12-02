@@ -1,0 +1,25 @@
+name: align-lyrics
+on:
+  push:
+    branches: [falling-into-you]
+    paths: ['tools/falling-into-you/lyrics.txt', 'tools/align/**']
+permissions:
+  contents: write
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -q stable-ts demucs soundfile
+      - run: python tools/align/align.py tools/falling-into-you/Falling_Into_You.flac tools/falling-into-you/lyrics.txt tools/falling-into-you/lines.json
+      - name: commit
+        run: |
+          git config user.name "clip-bot"
+          git config user.email "clip-bot@users.noreply.github.com"
+          git add tools/falling-into-you/lines.json
+          git commit -m "Align lyrics"
+          git pull --rebase -q origin falling-into-you
+          git push origin HEAD:falling-into-you
