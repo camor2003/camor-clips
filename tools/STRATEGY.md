@@ -15,3 +15,10 @@ Agreed with the owner on 2026-12-01. Every generated/scheduled clip must follow 
 11. No Russian text on screen.
 
 Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), also test 19:00–22:00.
+
+## Update 2026-12-02 (owner's decisions)
+- **Realistic footage only.** No more drawn/neon/VHS graphics. Use free Adobe Stock real video (people/faces in the first frame), rendered by `tools/realistic/make.py` via GitHub Actions (push a job json to `jobs/`).
+- **On-screen hook text from the first frame** (top third), e.g. "POV: he sends you this song at 3am".
+- **Lyrics must match the singing exactly**: use `auto_lyrics: true` (timings from `tools/falling-into-you/lines.json`, made by forced alignment). Never place lyric lines by guesswork.
+- Posting times: weekdays 12:00 and 18:00, Saturday 10:00 / 13:00 / 17:00 (Europe/Berlin).
+- Account stats 2026-12-02: avg watch ~2 s, completion <5% on drawn clips; hook-first short clips did better.
