@@ -1,0 +1,40 @@
+{
+ "name": "falling-into-you-13-real-pov-3am",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 17.25,
+ "hook": "POV: he sends you this\nsong at 3am",
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/02/83/27/H1080_F_402832742_VOx0Urkfv0TSL1z07C2bJ0F2NS7bJ09f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181109Z&X-Amz-Expires=3600&X-Amz-Signature=94641233eae83c70846aea0cc090657a384e43609b075ff6202519f6e77bba6e&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_402832742_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/05/21/07/61/F_521076106_HukDJvkUOX5MVuBNwIza8Gtk3WnixLm6.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181110Z&X-Amz-Expires=3600&X-Amz-Signature=b44a34f3991c47b2f06986e1d142f81c5affb4a4953d8a4617e701a685757428&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_521076106_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/07/47/79/81/F_747798181_DqHwVLTVIKAE5Fc13gfkx6maUfYfkqw6.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181112Z&X-Amz-Expires=3600&X-Amz-Signature=0faf681f19b6cc49da41b2a7691b3cd9f468bf9f881c4a3e0220c282b660d95b&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_747798181_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ],
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.75,
+   "text": "into you, into you"
+  },
+  {
+   "t0": 3.75,
+   "t1": 7.5,
+   "text": "falling, falling\ninto you"
+  },
+  {
+   "t0": 7.5,
+   "t1": 11.25,
+   "text": "into you"
+  }
+ ]
+}

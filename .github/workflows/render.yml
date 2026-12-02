@@ -17,7 +17,7 @@ jobs:
           for j in jobs/*.json; do
             n=$(python -c "import json,sys;print(json.load(open('$j'))['name'])")
             [ -f "$n.mp4" ] && continue
-            python tools/realistic/make.py "$j"
+            python tools/realistic/make.py "$j" || echo "FAILED $j"
           done
       - name: commit videos
         run: |

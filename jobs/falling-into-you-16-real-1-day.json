@@ -1,0 +1,40 @@
+{
+ "name": "falling-into-you-16-real-1-day",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 88.6,
+ "hook": "1 day until this song\nis out",
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/02/69/15/H1080_F_302691544_iuE16B2bAWjjkXVpdtogkOUKYQTIJmus.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181125Z&X-Amz-Expires=3600&X-Amz-Signature=629bf572efdc05e164715f8a4c84e4e5a63dc4fd7b6fceee0355e7ba53de533f&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_302691544_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/76/37/17/H1080_F_476371761_g6IIxJQgEwZbVa3sz9oRKVBrDRDBCvEB.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181126Z&X-Amz-Expires=3600&X-Amz-Signature=b7783ff36faf54d5e50a41f7af7df095cd3a7840b2bd7c2bec833265029fbf7a&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_476371761_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/08/21/75/86/H1080_F_821758688_wkAW29pZQ1ClxJ8DejLGHpKeozqdGRux.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181127Z&X-Amz-Expires=3600&X-Amz-Signature=811a7ab17f8ee359d091a814e2a6701d386c539dde1fc84fd300e1cceb3ee688&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_821758688_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ],
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.75,
+   "text": "we're falling,\nfalling forever"
+  },
+  {
+   "t0": 3.75,
+   "t1": 7.5,
+   "text": "lost in the lights\ntogether"
+  },
+  {
+   "t0": 7.5,
+   "t1": 11.25,
+   "text": "heaven is\nwherever you are"
+  }
+ ]
+}

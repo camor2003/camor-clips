@@ -1,0 +1,40 @@
+{
+ "name": "falling-into-you-15-real-cant-forget",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 211.23,
+ "hook": "this song is about someone\nyou can't forget",
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/84/64/09/H1080_F_484640985_oBlTHQAjISbLjuMLHsvIETTyp0gIXE2q.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181121Z&X-Amz-Expires=3600&X-Amz-Signature=d6e6ab122eecd821e356369b51edf5945c458e7227c8b76cdef10946c033bde7&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_484640985_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/06/87/34/69/H1080_F_687346929_hCpBxbpN6VddAmgjao9Xhr3Oo0m2HH6y.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181122Z&X-Amz-Expires=3600&X-Amz-Signature=df7b37c75bffdf165942f4872b951880c4aec1c779d7ddea5024628b472ee938&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_687346929_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/04/20/39/60/F_420396013_NEOXp3BGQtfGrMnjQtXOBXl0dnolttV7.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T181124Z&X-Amz-Expires=3600&X-Amz-Signature=06a8f46f7d34d87cf779ce70083512667d52aadfdd4422dea65bbe90f2a4ccec&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_420396013_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ],
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.75,
+   "text": "you're my favorite\nfalling star"
+  },
+  {
+   "t0": 3.75,
+   "t1": 7.5,
+   "text": "we're falling,\nfalling forever"
+  },
+  {
+   "t0": 7.5,
+   "t1": 11.25,
+   "text": "nothing could\nfeel this better"
+  }
+ ]
+}

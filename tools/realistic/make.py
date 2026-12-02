@@ -47,16 +47,34 @@ def text_png(text, path, big=False):
         y += 170 if big else 90
     out = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), im); out.save(path)
 
+def hook_png(text, path):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    font = ImageFont.truetype(os.path.join(FONTS, 'FiraSans-SemiBold.ttf'), 60)
+    lines = text.split('\n'); y = 330 - (len(lines)-1)*38
+    for ln in lines:
+        d.text((W//2, y), ln, font=font, fill=(255, 255, 255, 255), anchor='mm', stroke_width=7, stroke_fill=(0, 0, 0, 255))
+        y += 76
+    im.save(path)
+
 inputs = ['-i', f'{work}/video.mp4']
 fc = []; last = '[0:v]'
-for k, ln in enumerate(job.get('lines', [])):
+lines_all = list(job.get('lines', []))
+if job.get('hook'):
+    lines_all.insert(0, {'t0': 0, 't1': None, 'text': job['hook'], 'hook': True})
+for k, ln in enumerate(lines_all):
+    if ln.get('hook'):
+        p = f'{work}/hook.png'; hook_png(ln['text'], p)
+        inputs += ['-loop', '1', '-t', str(total), '-i', p]
+        fc.append(f"[{k+1}:v]format=rgba,setpts=PTS-STARTPTS[o{k}]")
+        fc.append(f"{last}[o{k}]overlay=0:0:eof_action=pass[v{k}]"); last = f'[v{k}]'
+        continue
     p = f'{work}/t{k}.png'; text_png(ln['text'], p, ln.get('big', False))
     d = ln['t1'] - ln['t0']
     inputs += ['-loop', '1', '-t', str(d), '-i', p]
     fc.append(f"[{k+1}:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1,fade=t=out:st={max(0, d-0.25)}:d=0.25:alpha=1,"
               f"setpts=PTS-STARTPTS+{ln['t0']}/TB[o{k}]")
     fc.append(f"{last}[o{k}]overlay=0:0:eof_action=pass[v{k}]"); last = f'[v{k}]'
-n = len(job.get('lines', [])) + 1
+n = len(lines_all) + 1
 inputs += ['-ss', str(job['song_start']), '-t', str(total), '-i', job['song']]
 fc.append(f"[{n}:a]afade=t=in:d=0.15,afade=t=out:st={total-0.6}:d=0.6[a]")
 run(['ffmpeg', '-y', '-v', 'error', *inputs, '-filter_complex', ';'.join(fc), '-map', last, '-map', '[a]',
