@@ -6,20 +6,20 @@
  "auto_lyrics": true,
  "clips": [
   {
-   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/02/69/15/H1080_F_302691544_iuE16B2bAWjjkXVpdtogkOUKYQTIJmus.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190537Z&X-Amz-Expires=3600&X-Amz-Signature=6e018c61d02f419889104820a5d682c49bb08d74dba23aa836b89b7c8fd87003&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_302691544_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/02/69/15/H1080_F_302691544_iuE16B2bAWjjkXVpdtogkOUKYQTIJmus.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T201324Z&X-Amz-Expires=3600&X-Amz-Signature=07dc7962a63ccd28b1dfbb19bb377724b4c8a41201ff2187916f13d07bee6090&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_302691544_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
    "start": 1,
    "dur": 3.75
   },
   {
-   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/76/37/17/H1080_F_476371761_g6IIxJQgEwZbVa3sz9oRKVBrDRDBCvEB.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190538Z&X-Amz-Expires=3600&X-Amz-Signature=6bf7f4b122c71aef291b6d0d601ed864f22475f5c20171b10ddd0a18a43c5dfd&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_476371761_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/76/37/17/H1080_F_476371761_g6IIxJQgEwZbVa3sz9oRKVBrDRDBCvEB.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T201325Z&X-Amz-Expires=3600&X-Amz-Signature=9e914624ccfa297b6147290edd3b2dace7825097616d0d59db84131b7096d1ac&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_476371761_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
    "start": 1,
    "dur": 3.75
   },
   {
-   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/08/21/75/86/H1080_F_821758688_wkAW29pZQ1ClxJ8DejLGHpKeozqdGRux.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190544Z&X-Amz-Expires=3600&X-Amz-Signature=d0c069f9fec99afd49db7b23dde221870bb4c4d5c5916104e1f8c8474f449819&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_821758688_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/08/21/75/86/H1080_F_821758688_wkAW29pZQ1ClxJ8DejLGHpKeozqdGRux.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T201326Z&X-Amz-Expires=3600&X-Amz-Signature=59c0fec152b37f08f7edd0dba6e58f6e618e2793cd1d43bb17e028a38db7f7b3&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_821758688_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
    "start": 1,
    "dur": 3.75
   }
  ],
- "rev": 1
+ "rev": 2
 }
