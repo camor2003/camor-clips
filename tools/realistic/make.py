@@ -23,7 +23,7 @@ for i, c in enumerate(job['clips']):
     src = f'{work}/src{i}'
     if not os.path.exists(src):
         req = urllib.request.Request(c['url'], headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, timeout=300) as r, open(src, 'wb') as f: f.write(r.read())
+        with urllib.request.urlopen(req, timeout=180) as r, open(src, 'wb') as f: f.write(r.read())
     out = f'{work}/seg{i}.mp4'
     grade = job.get('grade', 'eq=contrast=1.06:saturation=1.12:gamma=0.96')
     vf = (f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},'

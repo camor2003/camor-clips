@@ -1,0 +1,24 @@
+{
+ "name": "falling-into-you-15b-real-cant-forget",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 211.23,
+ "hook": "this song is about someone\nyou can't forget",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/84/64/09/H1080_F_484640985_oBlTHQAjISbLjuMLHsvIETTyp0gIXE2q.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190535Z&X-Amz-Expires=3600&X-Amz-Signature=b5dcbe941f6647296cdf35efdf90af6bb82cba3c24015e2ed9db29ca2c032422&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_484640985_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/06/87/34/69/H1080_F_687346929_hCpBxbpN6VddAmgjao9Xhr3Oo0m2HH6y.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190536Z&X-Amz-Expires=3600&X-Amz-Signature=92945d3a9c08ad9d9711427af3fd9b577acd56303e63dcafd7017c71e10e136e&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_687346929_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/88/72/20/H1080_F_488722058_s5WB3ZMoOJRFRnXiSMqLzdJG24mTL6yx.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190525Z&X-Amz-Expires=3600&X-Amz-Signature=c58bc2c134b3f05d4e4a4d33bd9373b03983b9e073ccbde0bb68280902bfc868&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_488722058_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ]
+}

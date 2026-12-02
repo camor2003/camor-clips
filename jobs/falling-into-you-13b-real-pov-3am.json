@@ -1,0 +1,24 @@
+{
+ "name": "falling-into-you-13b-real-pov-3am",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 17.25,
+ "hook": "POV: he sends you this\nsong at 3am",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/02/83/27/H1080_F_402832742_VOx0Urkfv0TSL1z07C2bJ0F2NS7bJ09f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190532Z&X-Amz-Expires=3600&X-Amz-Signature=4e6308d43b7899f37253312c96a9abb3be925349e4704684281d0eec36e362a5&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_402832742_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/64/46/57/H1080_F_364465730_Lp5y30Iy0fLbE0fqLjMY1Z8XDsq6Tk9f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190522Z&X-Amz-Expires=3600&X-Amz-Signature=0ca094cca2d33ba911f4ba7aa3f5e070023e684439af82e0b3b008e27428eab5&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_364465730_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/30/47/49/H1080_F_330474983_mQLkhGa03nYIt8OfAv9GOUgdqeHfY6dA.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190523Z&X-Amz-Expires=3600&X-Amz-Signature=a3ea5b264a2edccf4726514a5ae1ce918aecd19968aabb5a9e686012463dc253&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_330474983_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ]
+}

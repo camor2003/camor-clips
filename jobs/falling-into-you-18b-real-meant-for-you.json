@@ -1,0 +1,24 @@
+{
+ "name": "falling-into-you-18b-real-meant-for-you",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 144.55,
+ "hook": "if this song found you,\nit was meant for you",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/50/38/03/H1080_F_450380376_eA05GH7zlVQQYBU9YOddG3imsJrgq9q7.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190548Z&X-Amz-Expires=3600&X-Amz-Signature=7f973fe37d34016a2e7333b559b9685002d76b92f26c858cd5ccb985d162dfb7&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_450380376_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/05/48/52/32/H1080_F_548523222_HvLpMcikZnuVVY9ERaVAu93DgPOB0tAg.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190549Z&X-Amz-Expires=3600&X-Amz-Signature=b9b3fc23dc9d3742af6e2d347c4695b475d432b25f5d5ae3fbff8fc3523b2587&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_548523222_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/84/62/17/H1080_F_484621790_RbAsSpMGZVdFQjgjXo3BC0VR92k441n6.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T190550Z&X-Amz-Expires=3600&X-Amz-Signature=4c832e86d2e1c9b31923e23288bd1c6bb05b3904df032ca3675a7d13a202d457&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_484621790_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ]
+}
