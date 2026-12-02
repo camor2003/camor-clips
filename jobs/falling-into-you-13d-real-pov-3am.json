@@ -1,0 +1,29 @@
+{
+ "name": "falling-into-you-13d-real-pov-3am",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 130.60000000000002,
+ "hook": "POV: he sends you this\nsong at 3am",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/64/46/57/H1080_F_364465730_Lp5y30Iy0fLbE0fqLjMY1Z8XDsq6Tk9f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T201311Z&X-Amz-Expires=3600&X-Amz-Signature=93387bd889613656d3c7d65b4e90c8b31830f0e9f25f1fd009fe8ad11bdf08da&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_364465730_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 6,
+   "dur": 2.7
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/02/83/27/H1080_F_402832742_VOx0Urkfv0TSL1z07C2bJ0F2NS7bJ09f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T201310Z&X-Amz-Expires=3600&X-Amz-Signature=058601c114875367e677655980bd004df1055af894b42f7d922c9165e0dd2235&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_402832742_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/64/46/57/H1080_F_364465730_Lp5y30Iy0fLbE0fqLjMY1Z8XDsq6Tk9f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T201311Z&X-Amz-Expires=3600&X-Amz-Signature=93387bd889613656d3c7d65b4e90c8b31830f0e9f25f1fd009fe8ad11bdf08da&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_364465730_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/30/47/49/H1080_F_330474983_mQLkhGa03nYIt8OfAv9GOUgdqeHfY6dA.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T201312Z&X-Amz-Expires=3600&X-Amz-Signature=38f9cdd0e6b42873fdda5c1a168c26280d7671a7790de7b94a6411d1046f10cf&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_330474983_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ]
+}
