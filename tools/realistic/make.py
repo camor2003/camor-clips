@@ -1,0 +1,65 @@
+"""Build a TikTok clip from real stock footage + the song + lyric overlays.
+
+usage: python make.py jobs/<job>.json   -> writes <name>.mp4 in repo root
+job json:
+  name, song (path), song_start (s), clips: [{url, start, dur}], lines: [{t0, t1, text, big?}],
+  grade (optional ffmpeg eq string)
+"""
+import json, os, subprocess, sys, urllib.request
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+W, H, FPS = 1080, 1920, 30
+ROOT = os.path.dirname(os.path.abspath(__file__))
+FONTS = os.path.join(ROOT, '..', 'fonts')
+job = json.load(open(sys.argv[1]))
+work = 'work_' + job['name']; os.makedirs(work, exist_ok=True)
+
+def run(cmd):
+    print('+', ' '.join(cmd)[:300], flush=True); subprocess.run(cmd, check=True)
+
+# 1. download + cut + crop each clip
+segs = []
+for i, c in enumerate(job['clips']):
+    src = f'{work}/src{i}'
+    if not os.path.exists(src):
+        req = urllib.request.Request(c['url'], headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=300) as r, open(src, 'wb') as f: f.write(r.read())
+    out = f'{work}/seg{i}.mp4'
+    grade = job.get('grade', 'eq=contrast=1.06:saturation=1.12:gamma=0.96')
+    vf = (f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},'
+          f'{grade},vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p')
+    run(['ffmpeg', '-y', '-v', 'error', '-ss', str(c.get('start', 0)), '-t', str(c['dur']), '-i', src,
+         '-an', '-vf', vf, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', out])
+    segs.append(out)
+with open(f'{work}/list.txt', 'w') as f:
+    for s in segs: f.write(f"file '{os.path.abspath(s)}'\n")
+run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{work}/list.txt', '-c', 'copy', f'{work}/video.mp4'])
+total = sum(c['dur'] for c in job['clips'])
+
+# 2. lyric overlays
+def text_png(text, path, big=False):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    font = ImageFont.truetype(os.path.join(FONTS, 'Anton-Regular.ttf' if big else 'Cardo-Italic.ttf'), 150 if big else 68)
+    lines = text.split('\n'); y = (820 if big else 1150) - (len(lines)-1)*(90 if not big else 170)//2
+    for ln in lines:
+        for layer, col in ((sh, (0, 0, 0, 200)), (im, (255, 250, 242, 255))):
+            ImageDraw.Draw(layer).text((W//2, y), ln, font=font, fill=col, anchor='mm')
+        y += 170 if big else 90
+    out = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), im); out.save(path)
+
+inputs = ['-i', f'{work}/video.mp4']
+fc = []; last = '[0:v]'
+for k, ln in enumerate(job.get('lines', [])):
+    p = f'{work}/t{k}.png'; text_png(ln['text'], p, ln.get('big', False))
+    d = ln['t1'] - ln['t0']
+    inputs += ['-loop', '1', '-t', str(d), '-i', p]
+    fc.append(f"[{k+1}:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1,fade=t=out:st={max(0, d-0.25)}:d=0.25:alpha=1,"
+              f"setpts=PTS-STARTPTS+{ln['t0']}/TB[o{k}]")
+    fc.append(f"{last}[o{k}]overlay=0:0:eof_action=pass[v{k}]"); last = f'[v{k}]'
+n = len(job.get('lines', [])) + 1
+inputs += ['-ss', str(job['song_start']), '-t', str(total), '-i', job['song']]
+fc.append(f"[{n}:a]afade=t=in:d=0.15,afade=t=out:st={total-0.6}:d=0.6[a]")
+run(['ffmpeg', '-y', '-v', 'error', *inputs, '-filter_complex', ';'.join(fc), '-map', last, '-map', '[a]',
+     '-t', str(total), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '12M', '-bufsize', '24M',
+     '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', f"{job['name']}.mp4"])
+print('done', job['name'])

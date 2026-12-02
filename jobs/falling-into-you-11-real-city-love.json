@@ -1,0 +1,40 @@
+{
+ "name": "falling-into-you-11-real-city-love",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 199.98,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/84/62/17/H1080_F_484621790_RbAsSpMGZVdFQjgjXo3BC0VR92k441n6.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T172952Z&X-Amz-Expires=3600&X-Amz-Signature=cbe609f097813756da4f0efea5bdd6fb5d2359e33a2aa919c5bb37e5df4afa57&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_484621790_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/02/28/92/51/H1080_F_228925136_8hpPVkbXmPCo2XSTCElb3gEbXoopq5Lo.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T172953Z&X-Amz-Expires=3600&X-Amz-Signature=efa06d674658b6819fe5c78a4cb264ae27a3b9e4556559dcacbfb37b90da5a4b&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_228925136_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/05/13/06/51/H1080_F_513065108_MyuJhG0jMiMkFBsaRqmqxeFD90YvNrQC.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T172954Z&X-Amz-Expires=3600&X-Amz-Signature=8ec1afc43743a450793893bb0de87b23aa6697159a23823efd5576a5c548228f&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_513065108_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ],
+ "lines": [
+  {
+   "t0": 0,
+   "t1": 3.75,
+   "text": "we're falling,\nfalling forever"
+  },
+  {
+   "t0": 3.75,
+   "t1": 7.5,
+   "text": "lost in the lights\ntogether"
+  },
+  {
+   "t0": 7.5,
+   "t1": 11.25,
+   "text": "heaven is\nwherever you are"
+  }
+ ],
+ "stock": "Adobe Stock free: 484621790, 228925136, 513065108"
+}
