@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-13e-pov-3am-loop",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "POV: he sends you this\nsong at 3am",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/64/46/57/H1080_F_364465730_Lp5y30Iy0fLbE0fqLjMY1Z8XDsq6Tk9f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T151807Z&X-Amz-Expires=3600&X-Amz-Signature=5935c1e4104f19e7b701fe69e0fbd77aceaa5a43b4294a5a12bd3c00acb1e1ce&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_364465730_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 4,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/02/83/27/H1080_F_402832742_VOx0Urkfv0TSL1z07C2bJ0F2NS7bJ09f.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T151808Z&X-Amz-Expires=3600&X-Amz-Signature=144d69fb0030269e14f7a5e705ee2fef02b397c238bd332152f68312f66cd713&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_402832742_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}
