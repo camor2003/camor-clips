@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-19f-out-now-neon-loop",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "OUT NOW: the song you'll\nhave on repeat tonight",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/76/37/17/H1080_F_476371761_g6IIxJQgEwZbVa3sz9oRKVBrDRDBCvEB.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T215613Z&X-Amz-Expires=3600&X-Amz-Signature=d2175bb1b3b07d12b3f76a313f55478002646c95195bfeb9089fabb2c90c9911&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_476371761_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/08/15/28/41/H1080_F_815284171_8yhONUAYPEB1P92oCIB75m83pE6YEBm0.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T215611Z&X-Amz-Expires=3600&X-Amz-Signature=b276cc494bd3957bc2005e65ff647df0d8395fd65ec145f29cb56af494b68ac7&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_815284171_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}

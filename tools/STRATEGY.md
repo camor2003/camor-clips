@@ -26,3 +26,6 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 ## Update 2026-12-03 (retention data)
 - Retention on 11–14 s clips: 1 s ≈ 58%, 2 s ≈ 26%, 3 s ≈ 16%, end ≈ 1% → stuck at ~250 test views.
 - New default: **start exactly on the drop (song_start 133.3)**, **7.5 s loop**, big centered lyrics (98 px), close-up face in frame 1, hook text that invites replay/sharing.
+
+## Update 2026-12-03 (no repeats)
+- Never reuse a hook text or a stock clip that was already published. Before scheduling, check `tools/used.md`.
