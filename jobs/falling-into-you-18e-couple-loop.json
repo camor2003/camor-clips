@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-18e-couple-loop",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "if this song found you,\nit was meant for you",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/05/48/52/32/H1080_F_548523222_HvLpMcikZnuVVY9ERaVAu93DgPOB0tAg.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T143232Z&X-Amz-Expires=3600&X-Amz-Signature=02ce57e45432efbc75254039ca473c99a9fee430a3cf92b795d1c89d97e4e8df&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_548523222_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/84/62/17/H1080_F_484621790_RbAsSpMGZVdFQjgjXo3BC0VR92k441n6.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T143233Z&X-Amz-Expires=3600&X-Amz-Signature=a85606242038be55c963c220c75a50ea1785826104553aea039b2fcd0caee52a&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_484621790_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 3,
+   "dur": 3.75
+  }
+ ]
+}

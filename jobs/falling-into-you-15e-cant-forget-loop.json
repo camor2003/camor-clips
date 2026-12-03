@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-15e-cant-forget-loop",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "the song I can't\nstop replaying",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/88/72/20/H1080_F_488722058_s5WB3ZMoOJRFRnXiSMqLzdJG24mTL6yx.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T143226Z&X-Amz-Expires=3600&X-Amz-Signature=c3692f1dcb6b2a8d7e034f80c0bdb2537f4fc615ba36180ed395b79ed480ed19&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_488722058_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 6,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/84/64/09/H1080_F_484640985_oBlTHQAjISbLjuMLHsvIETTyp0gIXE2q.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T143227Z&X-Amz-Expires=3600&X-Amz-Signature=331b2973329c153ee47c165eb147d003ed6e674edac083d8f332974205133cb4&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_484640985_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ]
+}

@@ -39,12 +39,12 @@ total = sum(c['dur'] for c in job['clips'])
 # 2. lyric overlays
 def text_png(text, path, big=False):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    font = ImageFont.truetype(os.path.join(FONTS, 'Anton-Regular.ttf' if big else 'Cardo-Italic.ttf'), 150 if big else 68)
-    lines = text.split('\n'); y = (820 if big else 1150) - (len(lines)-1)*(90 if not big else 170)//2
+    font = ImageFont.truetype(os.path.join(FONTS, 'Anton-Regular.ttf' if big else 'Cardo-Italic.ttf'), 150 if big else 98)
+    lines = text.split('\n'); y = (820 if big else 1060) - (len(lines)-1)*(120 if not big else 170)//2
     for ln in lines:
         for layer, col in ((sh, (0, 0, 0, 200)), (im, (255, 250, 242, 255))):
             ImageDraw.Draw(layer).text((W//2, y), ln, font=font, fill=col, anchor='mm')
-        y += 170 if big else 90
+        y += 170 if big else 120
     out = Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), im); out.save(path)
 
 def hook_png(text, path):

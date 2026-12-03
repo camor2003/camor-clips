@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-14e-night-drive-loop",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "you'll replay this\nmore than once",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/41/03/26/H1080_F_441032612_q2RPUMp4P59OOIM3v2DfvkKfMBUwMy3g.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T143224Z&X-Amz-Expires=3600&X-Amz-Signature=620475a1050ccb807c0b0861fefa1736b255c73f88a7bc0c01c4fde31ff7d1ed&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_441032612_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 3,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/03/96/54/96/H1080_F_396549681_CScoTH82ML7FRheyvj1KqcYFgY7pg8Ti.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T143225Z&X-Amz-Expires=3600&X-Amz-Signature=a38511d370fdd154879bb707cbb66d74f2f0b4b52732bfe61617ab3b088a6e74&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_396549681_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ]
+}
