@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-22-out-now-dance",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "OUT NOW: dance to this\nwith your person",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/05/44/57/68/F_544576831_bOhs6jcy2mNiURc8HS5diiwLnQWrWisj.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220701Z&X-Amz-Expires=3600&X-Amz-Signature=3b6e1656d7554eb0f90f67ec7bd26f9207325e6eceb8107f8b1193b5542061cd&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_544576831_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/05/29/72/15/H1080_F_529721558_gDaGvm4Yb43I7JSAiFtpuzj6EOLjDrjO.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220702Z&X-Amz-Expires=3600&X-Amz-Signature=9b142ec01f9ab87012026d9e34a4e26c1947dff7b6a987d9acc7502204065835&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_529721558_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-21-car-ride",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "the song for every\nlate night car ride",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/20/42/21/51/H1080_F_2042215162_TiGbM9MWEfLpIHbF5nDAU1BY56QZT72A.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220659Z&X-Amz-Expires=3600&X-Amz-Signature=9b576f33f53da656c52f08ed9f7edd2bd920d40931d669b7fbf02169e7f6c26b&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_2042215162_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/05/27/66/07/H1080_F_527660709_eSGpZaiceUDaK7Hp9j5At2dDJP8fCNc0.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220700Z&X-Amz-Expires=3600&X-Amz-Signature=7952235ade1a954f539bec973f074a3fc3790732f4c4e1b6040bb14e910e5c35&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_527660709_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 3,
+   "dur": 3.75
+  }
+ ]
+}

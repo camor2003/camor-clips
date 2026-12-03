@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-24-out-now-tag",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "OUT NOW: tag who this\nreminds you of",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/89/61/38/H1080_F_489613885_melSSMKr9tKpl4RB5wQEd3IzE6lt4YVU.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220706Z&X-Amz-Expires=3600&X-Amz-Signature=54bd8d87718035cfbeb06d63daad0dd00816cfca9e975243ffa26af91bfcf1f6&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_489613885_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/05/09/09/26/H1080_F_509092605_T7ym6ex9LhDCs0dK6eurN89mJVijiXm1.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220707Z&X-Amz-Expires=3600&X-Amz-Signature=6e734517b3a10591ec39a628a60b915868530ab5948dcae899e88e981a1da1a2&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_509092605_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}

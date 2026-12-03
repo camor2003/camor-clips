@@ -1,0 +1,19 @@
+{
+ "name": "falling-into-you-20-slow-dance",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "if you've ever loved someone\nyou couldn't keep",
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/08/26/78/86/H1080_F_826788615_svBkTNLEQV1XdFzjV3ElQJqoTvEI67vY.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220657Z&X-Amz-Expires=3600&X-Amz-Signature=b7beda4f3ccb5b5fdf80f3feb8333b7fdffad24d932aa0ab4face5a4a7289de5&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_826788615_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/14/98/26/14/H1080_F_1498261420_IjTAypHiv4ut57PuQGph67QT0Yl9luwN.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T220658Z&X-Amz-Expires=3600&X-Amz-Signature=bfef2a528d8efb405dead039ec6fb5264ba3de8fdc7a34e1db15d498c15ad57d&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_1498261420_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}
