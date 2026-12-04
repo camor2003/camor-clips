@@ -11,3 +11,5 @@
 | 12-05 10:00 | 22-out-now-dance | OUT NOW: dance to this with your person | 544576831, 529721558 |
 | 12-05 13:00 | 23-out-today-thinking | out today: for the one you're thinking about | 476823294, 873795066 |
 | 12-05 17:00 | 24-out-now-tag | OUT NOW: tag who this reminds you of | 489613885, 509092605 |
+| 12-06 12:00 | 26-wrote-this | I wrote this song about the night I realized I was falling for you | 643608073, 317719920 |
+| 12-06 18:00 | 27-brave-enough | the song I'd send you if I was brave enough | 437933945, 356299392 |

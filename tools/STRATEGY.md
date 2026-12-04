@@ -29,3 +29,8 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 
 ## Update 2026-12-03 (no repeats)
 - Never reuse a hook text or a stock clip that was already published. Before scheduling, check `tools/used.md`.
+
+## Update 2026-12-04 (evening review)
+- Drop-first loops get bigger test pools (up to 520 views) but the 1→2 s cliff remains (60–75% → 15–26%).
+- Back-of-head first frame = worst clip (53/15/5%). Close-up faces only.
+- Try artist-story hook text that takes 2–3 s to read (`hook_size: 70`).
