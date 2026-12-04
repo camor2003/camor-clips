@@ -1,0 +1,20 @@
+{
+ "name": "falling-into-you-27-brave-enough",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "the song I'd send you\nif I was brave enough",
+ "hook_size": 70,
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/04/37/93/39/H1080_F_437933945_Nwtk38z4rS45ta96xnUDbCmn6Eh9ZNXm.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T193110Z&X-Amz-Expires=3600&X-Amz-Signature=161aedbbae9f69c736141ae3a7aefe7a725dfad46b83f09f0ce5719fc6f9dc50&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_437933945_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/03/56/29/93/F_356299392_Zhgft4UOegr7SgwjxSfH5iyYo99RzE7O.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261204%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T193111Z&X-Amz-Expires=3600&X-Amz-Signature=a6e09dd15c4c3915ed0dda8f2b316cb1ad50498f57f0bbda84293fa55e28245e&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_356299392_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}

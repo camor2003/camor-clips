@@ -1,0 +1,20 @@
+{
+ "name": "falling-into-you-26-wrote-this",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "I wrote this song about\nthe night I realized\nI was falling for you",
+ "hook_size": 70,
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/06/43/60/80/H1080_F_643608073_kcU1rvxfWsgNUVhwVlpBBwuEDKBWN0ed.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T193109Z&X-Amz-Expires=3600&X-Amz-Signature=0e0c5121d9d804f9b863f3cafc84f3e4c20e2b857f5fcd42a29bd9f2e1d98faf&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_643608073_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  },
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/03/17/71/99/F_317719920_58OUTKz7yoCj0xImiJQ6ERjN6KmGiwve.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261204%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T193107Z&X-Amz-Expires=3600&X-Amz-Signature=4624ee0adf02c8feed2d752843e2986882c4471d1fe22e6748e459ae2744823b&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_317719920_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}

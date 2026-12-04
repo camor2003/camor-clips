@@ -49,11 +49,11 @@ def text_png(text, path, big=False):
 
 def hook_png(text, path):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    font = ImageFont.truetype(os.path.join(FONTS, 'FiraSans-SemiBold.ttf'), 60)
-    lines = text.split('\n'); y = 330 - (len(lines)-1)*38
+    font = ImageFont.truetype(os.path.join(FONTS, 'FiraSans-SemiBold.ttf'), job.get('hook_size', 60))
+    lines = text.split('\n'); hs = job.get('hook_size', 60); y = 330 - (len(lines)-1)*int(hs*0.63)
     for ln in lines:
         d.text((W//2, y), ln, font=font, fill=(255, 255, 255, 255), anchor='mm', stroke_width=7, stroke_fill=(0, 0, 0, 255))
-        y += 76
+        y += int(hs*1.27)
     im.save(path)
 
 inputs = ['-i', f'{work}/video.mp4']
