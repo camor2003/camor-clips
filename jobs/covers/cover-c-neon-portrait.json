@@ -1,0 +1,13 @@
+{
+ "name": "cover-c-neon-portrait",
+ "url": "https://stock-apex-images-prod-ew1.s3.eu-west-1.amazonaws.com/7c36e29d15fb632dbb9d5292fd88c39de36b1d96bde981a07cc275fb8980a1ad.jpg?response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_307446706.jpeg%22&response-content-type=image%2Fjpeg&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAUMGGMQGERDWXM64M%2F20261205%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T012440Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=0ae6dc86bbe9cd1b1321e597be6391d0f49d8dd55365de3b2877a5c1dd0e8535",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "tint": [
+  255,
+  90,
+  170
+ ]
+}

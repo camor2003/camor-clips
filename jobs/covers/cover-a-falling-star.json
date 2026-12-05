@@ -1,0 +1,13 @@
+{
+ "name": "cover-a-falling-star",
+ "url": "https://stock-apex-images-prod-ew1.s3.eu-west-1.amazonaws.com/6dd4edd3fd256eb25a202116f53d729715b8ff2d36cb6b4c9f0640f57d9e7ffe.jpg?response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_480084181.jpeg%22&response-content-type=image%2Fjpeg&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAUMGGMQGERDWXM64M%2F20261205%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T012417Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=d4dd196ee2eae29e50387eca5977f86b72d994ba395e76ca7e5b75a75d3e30c0",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "tint": [
+  255,
+  120,
+  190
+ ]
+}
