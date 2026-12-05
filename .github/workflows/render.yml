@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg || (sleep 20; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg)
-      - run: pip install -q pillow
+      - run: pip install -q pillow numpy
       - name: align lyrics (once)
         run: |
           if [ ! -f tools/falling-into-you/lines.json ]; then
@@ -42,7 +42,7 @@ jobs:
           mkdir -p /tmp/out /tmp/cov && cp *.mp4 /tmp/out/ 2>/dev/null || true; cp covers/*.jpg /tmp/cov/ 2>/dev/null || true
           git fetch -q origin falling-into-you && git reset -q --hard origin/falling-into-you
           for f in /tmp/out/*.mp4; do [ -f "$(basename $f)" ] || cp "$f" .; done
-          mkdir -p covers; for f in /tmp/cov/*.jpg; do [ -f "covers/$(basename $f)" ] || cp "$f" covers/; done
+          mkdir -p covers; for f in /tmp/cov/*.jpg; do [ -f "$f" ] || continue; [ -f "covers/$(basename $f)" ] || cp "$f" covers/; done
           git add *.mp4 covers || true
           git diff --cached --quiet && exit 0
           git commit -m "Render clips"
