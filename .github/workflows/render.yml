@@ -27,14 +27,23 @@ jobs:
             [ -f "$n.mp4" ] && continue
             timeout 900 python tools/realistic/make.py "$j" || echo "FAILED $j"
           done
+      - name: covers
+        run: |
+          for j in jobs/covers/*.json; do
+            [ -f "$j" ] || continue
+            n=$(python -c "import json;print(json.load(open('$j'))['name'])")
+            [ -f "covers/$n.jpg" ] && continue
+            python tools/cover/make_cover.py "$j" || echo "FAILED $j"
+          done
       - name: commit
         run: |
           git config user.name "clip-bot"
           git config user.email "clip-bot@users.noreply.github.com"
-          mkdir -p /tmp/out && cp *.mp4 /tmp/out/ 2>/dev/null || true
+          mkdir -p /tmp/out /tmp/cov && cp *.mp4 /tmp/out/ 2>/dev/null || true; cp covers/*.jpg /tmp/cov/ 2>/dev/null || true
           git fetch -q origin falling-into-you && git reset -q --hard origin/falling-into-you
           for f in /tmp/out/*.mp4; do [ -f "$(basename $f)" ] || cp "$f" .; done
-          git add *.mp4 || true
+          mkdir -p covers; for f in /tmp/cov/*.jpg; do [ -f "covers/$(basename $f)" ] || cp "$f" covers/; done
+          git add *.mp4 covers || true
           git diff --cached --quiet && exit 0
           git commit -m "Render clips"
           git push origin HEAD:falling-into-you
