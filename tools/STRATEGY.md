@@ -34,3 +34,8 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 - Drop-first loops get bigger test pools (up to 520 views) but the 1→2 s cliff remains (60–75% → 15–26%).
 - Back-of-head first frame = worst clip (53/15/5%). Close-up faces only.
 - Try artist-story hook text that takes 2–3 s to read (`hook_size: 70`).
+
+## Update 2026-12-05 (release day review)
+- Best: emotional close-ups + viewer-feeling hooks ("for the one you're thinking about": 3.5 s avg, 68/31/14%; "for the one you couldn't keep": 428 views).
+- Worst: party / group / dance shots ("tag who this reminds you of": 54/15/4%). This song = sad romance, not party.
+- Check source clip length (a 2nd segment past the end gives a short video). No smoking shots.

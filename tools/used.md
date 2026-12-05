@@ -13,3 +13,5 @@
 | 12-05 17:00 | 24-out-now-tag | OUT NOW: tag who this reminds you of | 489613885, 509092605 |
 | 12-06 12:00 | 26-wrote-this | I wrote this song about the night I realized I was falling for you | 643608073, 317719920 |
 | 12-06 18:00 | 27-brave-enough | the song I'd send you if I was brave enough | 437933945, 356299392 |
+| 12-07 12:00 | 28c-crosses-your-mind | for the one who still crosses your mind at night | 583982970 |
+| 12-07 18:00 | 29-miss-someone | if you miss someone right now, this is for you | 1833844099, 351776330 |
