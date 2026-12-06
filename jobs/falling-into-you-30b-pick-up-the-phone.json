@@ -1,0 +1,20 @@
+{
+ "name": "falling-into-you-30b-pick-up-the-phone",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "for the one you'd still\npick up the phone for",
+ "hook_size": 66,
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/08/14/58/48/H1080_F_814584820_Dpo2yhXBGZ0txWFQqff9hCWJi57u7Tlz.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T193104Z&X-Amz-Expires=3600&X-Amz-Signature=5ec5c4c4a2097ffe560a3d67f9fb7ff4bb2ed0df3354fe8f499903f579d41186&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_814584820_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/10/05/37/03/H1080_F_1005370304_TMUWqNRfmwxOvQuT4qViJjWVMVA02N4z.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T194809Z&X-Amz-Expires=3600&X-Amz-Signature=0f8ec7fbe421ee4d31302884a90547577e3ce8614b438e903f92e231a7776b0d&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_1005370304_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 2,
+   "dur": 3.75
+  }
+ ]
+}
