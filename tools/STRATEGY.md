@@ -39,3 +39,8 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 - Best: emotional close-ups + viewer-feeling hooks ("for the one you're thinking about": 3.5 s avg, 68/31/14%; "for the one you couldn't keep": 428 views).
 - Worst: party / group / dance shots ("tag who this reminds you of": 54/15/4%). This song = sad romance, not party.
 - Check source clip length (a 2nd segment past the end gives a short video). No smoking shots.
+
+## Update 2026-12-06
+- Artist-story 3-line hook ("I wrote this…") did not beat viewer-feeling hooks. Backlit/flare first frame = worst ever (46/5/2%). Lit faces on dark background only.
+- Always verify the VIDEO stream is 7.5 s after render (short sources silently truncate).
+- A/B on 12-08: chorus-2 drop (133.3) vs jersey post-chorus (224.5).

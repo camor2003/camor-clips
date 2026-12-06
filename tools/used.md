@@ -15,3 +15,5 @@
 | 12-06 18:00 | 27-brave-enough | the song I'd send you if I was brave enough | 437933945, 356299392 |
 | 12-07 12:00 | 28c-crosses-your-mind | for the one who still crosses your mind at night | 583982970 |
 | 12-07 18:00 | 29-miss-someone | if you miss someone right now, this is for you | 1833844099, 351776330 |
+| 12-08 12:00 | 30c-pick-up-the-phone | for the one you'd still pick up the phone for | 1005370304 (814584820, 467406645 tried, too short) |
+| 12-08 18:00 | 31-rent-free-jersey (audio test 224.5) | this part lives in my head rent free | 733669755, 849232669 |
