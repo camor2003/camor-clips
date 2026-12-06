@@ -1,0 +1,20 @@
+{
+ "name": "falling-into-you-31-rent-free-jersey",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 224.5,
+ "hook": "this part lives in my\nhead rent free",
+ "hook_size": 66,
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/07/33/66/97/H1080_F_733669755_cjpxlofxTSjsD9QhnBYzbUIwFtbhyG6r.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T193106Z&X-Amz-Expires=3600&X-Amz-Signature=b9f9f23b7f19f3c722278667cc5f035b13cad9084d61c7d505fe6c28b2974e95&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_733669755_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  },
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/08/49/23/26/H1080_F_849232669_i8aNtVJOY5iMnvrq23rhGGmlbxDRXPiP.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261206T193107Z&X-Amz-Expires=3600&X-Amz-Signature=041771b783fb3baf8d1daa1373b7f005d17fac584d04fa0f35669f8ca1d6b49c&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_849232669_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 1,
+   "dur": 3.75
+  }
+ ]
+}
