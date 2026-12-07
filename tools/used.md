@@ -17,3 +17,5 @@
 | 12-07 18:00 | 29-miss-someone | if you miss someone right now, this is for you | 1833844099, 351776330 |
 | 12-08 12:00 | 30c-pick-up-the-phone | for the one you'd still pick up the phone for | 1005370304 (814584820, 467406645 tried, too short) |
 | 12-08 18:00 | 31-rent-free-jersey (audio test 224.5) | this part lives in my head rent free | 733669755, 849232669 |
+| 12-09 12:00 | 32a-never-texted-back | for the one who never texted back | 267020430 (32b 1525750708 rendered, unused) |
+| 12-09 18:00 | 33a-almost-told | for the one you almost told how you felt | 495984565 (33b 434375337 rendered, unused) |

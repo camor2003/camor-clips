@@ -44,3 +44,8 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 - Artist-story 3-line hook ("I wrote this…") did not beat viewer-feeling hooks. Backlit/flare first frame = worst ever (46/5/2%). Lit faces on dark background only.
 - Always verify the VIDEO stream is 7.5 s after render (short sources silently truncate).
 - A/B on 12-08: chorus-2 drop (133.3) vs jersey post-chorus (224.5).
+
+## Update 2026-12-07
+- Best 3 s retention + completion so far: ONE continuous shot, person turns and looks INTO the camera (64/32/19%, 5.6% complete, +1 follower).
+- Couple-kissing close-up = viewer watches from outside → weaker (54/24/10%).
+- New default: single 7.5 s shot, eye contact, lit face on dark background; render 2 candidates per slot and pick by frames.
