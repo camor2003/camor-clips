@@ -1,0 +1,15 @@
+{
+ "name": "falling-into-you-32b-never-texted-back",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "for the one who never\ntexted back",
+ "hook_size": 66,
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://encoded-videos-0.s3.us-east-1.amazonaws.com/15/25/75/07/H1080_F_1525750708_SyUJWt4te1xBm8tBfvTor2gYRKYBjE6C.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261207%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261207T193101Z&X-Amz-Expires=3600&X-Amz-Signature=cc90ec07a765e8024aad1f40e94608e559570eca9bd0a7f66f9be31f36e7fff0&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_1525750708_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 0.3,
+   "dur": 7.5
+  }
+ ]
+}
