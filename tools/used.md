@@ -19,3 +19,5 @@
 | 12-08 18:00 | 31-rent-free-jersey (audio test 224.5) | this part lives in my head rent free | 733669755, 849232669 |
 | 12-09 12:00 | 32a-never-texted-back | for the one who never texted back | 267020430 (32b 1525750708 rendered, unused) |
 | 12-09 18:00 | 33a-almost-told | for the one you almost told how you felt | 495984565 (33b 434375337 rendered, unused) |
+- 2026-12-10 12:00 34b-pretend-over — "for the one you pretend / you're over" — stock 307893548 (unused alt 34a: 583975182)
+- 2026-12-10 18:00 35a-still-love — "for the one you'd still / choose, even now" — stock 500400248 (unused alt 35b: 546508486)

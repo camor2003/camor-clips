@@ -49,3 +49,7 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 - Best 3 s retention + completion so far: ONE continuous shot, person turns and looks INTO the camera (64/32/19%, 5.6% complete, +1 follower).
 - Couple-kissing close-up = viewer watches from outside → weaker (54/24/10%).
 - New default: single 7.5 s shot, eye contact, lit face on dark background; render 2 candidates per slot and pick by frames.
+
+## Update 2026-12-08
+- A/B song section: chorus-2 (133.3) 62/29/16% vs final post-chorus (224.5) 68/26/4% at s1/s2/s3 -> chorus holds 4x better at s3. Keep song_start 133.3 only.
+- Best format remains single continuous shot, face turns/looks into camera (Dec 7: 64/32/19%, 5.6% complete).
