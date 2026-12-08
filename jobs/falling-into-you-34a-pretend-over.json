@@ -1,0 +1,15 @@
+{
+ "name": "falling-into-you-34a-pretend-over",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "for the one you pretend\nyou're over",
+ "hook_size": 66,
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/05/83/97/51/F_583975182_DtUKt0fxzN1kTtcu3qFD6gE0afEj122X.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261208%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261208T193045Z&X-Amz-Expires=3600&X-Amz-Signature=ae08235b678cc031090c7fc5b79a6e06ac4cac4293c970e9b5051a99945e0e8d&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_583975182_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 0.3,
+   "dur": 7.5
+  }
+ ]
+}
