@@ -30,6 +30,17 @@ jobs:
             [ -f "$n.mp4" ] && continue
             mkdir -p logs; timeout 1500 python tools/realistic/make.py "$j" > "logs/$n.log" 2>&1 || echo "FAILED $j" | tee -a "logs/$n.log"; tail -5 "logs/$n.log"
           done
+      - name: portraits
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          mkdir -p logs portraits
+          for j in jobs/portraits/*.json; do
+            [ -f "$j" ] || continue
+            n=$(python -c "import json;print(json.load(open('$j'))['name'])")
+            ls portraits/${n}_* >/dev/null 2>&1 && continue
+            timeout 1500 python tools/aichar/portraits.py "$j" > "logs/portraits-$n.log" 2>&1 || echo FAILED >> "logs/portraits-$n.log"
+          done
       - name: covers
         run: |
           for j in jobs/covers/*.json; do
@@ -42,13 +53,14 @@ jobs:
         run: |
           git config user.name "clip-bot"
           git config user.email "clip-bot@users.noreply.github.com"
-          mkdir -p /tmp/out /tmp/cov && cp *.mp4 /tmp/out/ 2>/dev/null || true; cp tools/aichar/master.jpg /tmp/master.jpg 2>/dev/null || true; for d in work_*; do cp $d/*.still.jpg /tmp/cov/ 2>/dev/null || true; done; cp covers/*.jpg /tmp/cov/ 2>/dev/null || true; cp -r logs /tmp/logs 2>/dev/null || true
+          mkdir -p /tmp/out /tmp/cov && cp *.mp4 /tmp/out/ 2>/dev/null || true; cp tools/aichar/master.jpg /tmp/master.jpg 2>/dev/null || true; for d in work_*; do cp $d/*.still.jpg /tmp/cov/ 2>/dev/null || true; done; cp covers/*.jpg /tmp/cov/ 2>/dev/null || true; cp -r logs /tmp/logs 2>/dev/null || true; cp -r portraits /tmp/portraits 2>/dev/null || true
           git fetch -q origin falling-into-you && git reset -q --hard origin/falling-into-you
           for f in /tmp/out/*.mp4; do [ -f "$(basename $f)" ] || cp "$f" .; done
           mkdir -p covers; for f in /tmp/cov/*.jpg; do [ -f "$f" ] || continue; [ -f "covers/$(basename $f)" ] || cp "$f" covers/; done
           [ -f /tmp/master.jpg ] && [ ! -f tools/aichar/master.jpg ] && cp /tmp/master.jpg tools/aichar/master.jpg
           mkdir -p logs; cp /tmp/logs/*.log logs/ 2>/dev/null || true
-          git add logs 2>/dev/null || true
+          mkdir -p portraits; cp -n /tmp/portraits/*.jpg portraits/ 2>/dev/null || true
+          git add logs portraits 2>/dev/null || true
           git add *.mp4 covers tools/aichar/master.jpg 2>/dev/null || git add *.mp4 covers || true
           git diff --cached --quiet && exit 0
           git commit -m "Render clips"
