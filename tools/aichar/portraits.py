@@ -27,10 +27,33 @@ def poll(prompt, seed, out):
     url = 'https://image.pollinations.ai/prompt/' + urllib.parse.quote(prompt) + f'?width=576&height=1024&seed={seed}&nologo=true&model=flux'
     d = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=240).read()
     open(out, 'wb').write(d); time.sleep(46)
+def kontext(ref, prompt, seed):
+    from gradio_client import Client, handle_file
+    for tok in ([TOKEN, None] if TOKEN else [None]):
+        for sp in ['black-forest-labs/FLUX.1-Kontext-Dev']:
+            try:
+                try: c = Client(sp, hf_token=tok, verbose=False)
+                except TypeError: c = Client(sp, token=tok)
+                eps = c.view_api(return_format='dict', print_info=False)['named_endpoints']
+                ep = '/infer' if '/infer' in eps else list(eps)[0]
+                kw = {}
+                for p in eps[ep]['parameters']:
+                    n = p['parameter_name']
+                    if 'image' in n: kw[n] = handle_file(ref)
+                    elif n == 'prompt': kw[n] = prompt
+                    elif n == 'seed': kw[n] = seed
+                    elif 'randomize' in n: kw[n] = False
+                print('kontext call', sp, 'token' if tok else 'anon', list(kw), flush=True)
+                res = c.predict(api_name=ep, **kw)
+                path = res[0] if isinstance(res, (list, tuple)) else res
+                if isinstance(path, dict): path = path.get('path') or path.get('url')
+                return path
+            except Exception as e:
+                print('kontext fail', 'token' if tok else 'anon', str(e)[:300], flush=True)
 for i, v in enumerate(job['variants']):
     out = f"portraits/{job['name']}_{i+1}.jpg"
     if os.path.exists(out): continue
-    p = hf(v['prompt'], v.get('seed', 7))
+    p = kontext(v['ref'], v['prompt'], v.get('seed', 7)) if v.get('ref') else hf(v['prompt'], v.get('seed', 7))
     if p and os.path.exists(str(p)):
         import subprocess; subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', p, out], check=True)
     else:
