@@ -1,0 +1,16 @@
+{
+ "name": "falling-into-you-43a-film-tears",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "auto_lyrics": true,
+ "lyric_y": 1480,
+ "lyric_size": 64,
+ "grade": "eq=contrast=1.12:saturation=0.88:gamma=0.93,colorbalance=rs=0.04:bs=-0.03:rh=0.03:bh=-0.02",
+ "clips": [
+  {
+   "url": "https://fotolia-prod-videos-0.s3.eu-west-1.amazonaws.com/15/38/68/16/F_1538681650_yuSNpQ6MCS6nlOUYTrmeERVxr4qV6IYV.video?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUMGGMQGEWQT4MZ67%2F20261216%2Feu-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T080036Z&X-Amz-Expires=3600&X-Amz-Signature=0f1ab8e58055e3b644dcabcf665f5bae3802bd5952f3b2f26fc3c68b1924df8c&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22AdobeStock_1538681650_HD.mov%22&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+   "start": 0.5,
+   "dur": 7.5
+  }
+ ]
+}
