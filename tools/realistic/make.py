@@ -21,6 +21,9 @@ def run(cmd):
 segs = []
 for i, c in enumerate(job['clips']):
     src = f'{work}/src{i}'
+    if not os.path.exists(src) and c.get('ai_prompt'):
+        run(['python', os.path.join(ROOT, '..', 'aichar', 'gen.py'), c['ai_prompt'], str(c.get('seed', 7)),
+             str(c['dur']), src + '.mp4', c.get('motion', 'in')]); os.rename(src + '.mp4', src)
     if not os.path.exists(src):
         req = urllib.request.Request(c['url'], headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=180) as r, open(src, 'wb') as f: f.write(r.read())
