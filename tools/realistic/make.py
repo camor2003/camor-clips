@@ -21,6 +21,9 @@ def run(cmd):
 segs = []
 for i, c in enumerate(job['clips']):
     src = f'{work}/src{i}'
+    if not os.path.exists(src) and c.get('fal_scene'):
+        run(['python', os.path.join(ROOT, '..', 'aichar', 'fal_gen.py'), c['fal_scene'], str(c['dur']), src + '.mp4'])
+        os.rename(src + '.mp4', src)
     if not os.path.exists(src) and c.get('ai_prompt'):
         run(['python', os.path.join(ROOT, '..', 'aichar', 'gen.py'), c['ai_prompt'], str(c.get('seed', 7)),
              str(c['dur']), src + '.mp4', c.get('motion', 'in')]); os.rename(src + '.mp4', src)
