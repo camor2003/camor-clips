@@ -1,0 +1,4 @@
++ ffmpeg -y -v error -ss 0.5 -t 7.5 -i work_falling-into-you-43a-film-tears/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.12:saturation=0.88:gamma=0.93,colorbalance=rs=0.04:bs=-0.03:rh=0.03:bh=-0.02,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv4
++ ffmpeg -y -v error -f concat -safe 0 -i work_falling-into-you-43a-film-tears/list.txt -c copy work_falling-into-you-43a-film-tears/video.mp4
++ ffmpeg -y -v error -i work_falling-into-you-43a-film-tears/video.mp4 -loop 1 -t 2.02 -i work_falling-into-you-43a-film-tears/t0.png -loop 1 -t 2.37 -i work_falling-into-you-43a-film-tears/t1.png -loop 1 -t 3.1900000000000004 -i work_falling-into-you-43a-film-tears/t2.png -ss 133.3 -t 7.5 -i tools/fa
+done falling-into-you-43a-film-tears
