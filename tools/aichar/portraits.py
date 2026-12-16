@@ -23,8 +23,12 @@ def hf(prompt, seed):
             print('hf ok', sp, flush=True); return path
         except Exception as e:
             print('hf fail', sp, str(e)[:300], flush=True)
-def poll(prompt, seed, out):
+def poll(prompt, seed, out, ref=None):
     url = 'https://image.pollinations.ai/prompt/' + urllib.parse.quote(prompt) + f'?width=576&height=1024&seed={seed}&nologo=true&model=flux'
+    if ref:
+        url = ('https://image.pollinations.ai/prompt/' + urllib.parse.quote(prompt) + f'?width=576&height=1024&seed={seed}&nologo=true&model=kontext&image='
+               + urllib.parse.quote('https://raw.githubusercontent.com/camor2003/camor-clips/falling-into-you/' + ref, safe=''))
+        print('pollinations kontext', flush=True)
     d = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=240).read()
     open(out, 'wb').write(d); time.sleep(46)
 def kontext(ref, prompt, seed):
@@ -57,5 +61,8 @@ for i, v in enumerate(job['variants']):
     if p and os.path.exists(str(p)):
         import subprocess; subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', p, out], check=True)
     else:
-        poll(v['prompt'], v.get('seed', 7), out)
+        if v.get('ref') and v.get('no_fallback_without_ref'):
+            poll(v['prompt'], v.get('seed', 7), out, v['ref'])
+        else:
+            poll(v['prompt'], v.get('seed', 7), out)
     print('saved', out, flush=True)
