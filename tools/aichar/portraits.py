@@ -54,9 +54,22 @@ def kontext(ref, prompt, seed):
                 return path
             except Exception as e:
                 print('kontext fail', 'token' if tok else 'anon', str(e)[:300], flush=True)
+def fal_edit(ref, prompt):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    os.environ.setdefault('FAL_KEY', '')
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('falmod', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fal_lib.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    url = 'https://raw.githubusercontent.com/camor2003/camor-clips/falling-into-you/' + ref
+    return m.first([
+        ('fal-ai/nano-banana/edit', {'prompt': prompt, 'image_urls': [url], 'num_images': 1, 'aspect_ratio': '9:16'}, lambda r: r['images'][0]['url']),
+        ('fal-ai/flux-pro/kontext', {'prompt': prompt, 'image_url': url, 'aspect_ratio': '9:16'}, lambda r: r['images'][0]['url'])])
 for i, v in enumerate(job['variants']):
     out = f"portraits/{job['name']}_{i+1}.jpg"
     if os.path.exists(out): continue
+    if v.get('engine') == 'fal':
+        u = fal_edit(v['ref'], v['prompt'])
+        urllib.request.urlretrieve(u, out); print('saved', out, flush=True); continue
     p = kontext(v['ref'], v['prompt'], v.get('seed', 7)) if v.get('ref') else hf(v['prompt'], v.get('seed', 7))
     if p and os.path.exists(str(p)):
         import subprocess; subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', p, out], check=True)

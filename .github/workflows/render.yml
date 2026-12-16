@@ -33,6 +33,7 @@ jobs:
       - name: portraits
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
         run: |
           mkdir -p logs portraits
           for j in jobs/portraits/*.json; do
