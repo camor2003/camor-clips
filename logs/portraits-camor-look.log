@@ -1,0 +1,14 @@
+Loaded as API: https://black-forest-labs-flux-1-dev.hf.space
+hf ok black-forest-labs/FLUX.1-dev
+saved portraits/camor-look_1.jpg
+Loaded as API: https://black-forest-labs-flux-1-dev.hf.space
+hf ok black-forest-labs/FLUX.1-dev
+saved portraits/camor-look_2.jpg
+Loaded as API: https://black-forest-labs-flux-1-dev.hf.space
+hf ok black-forest-labs/FLUX.1-dev
+saved portraits/camor-look_3.jpg
+Loaded as API: https://black-forest-labs-flux-1-dev.hf.space
+hf fail black-forest-labs/FLUX.1-dev You have exceeded your free ZeroGPU quota (112s requested vs. 102s left). Try again in 23:39:46. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU
+Loaded as API: https://black-forest-labs-flux-1-schnell.hf.space
+hf fail black-forest-labs/FLUX.1-schnell You have exceeded your free ZeroGPU quota (105s requested vs. 102s left). Try again in 23:39:45. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU
+saved portraits/camor-look_4.jpg
