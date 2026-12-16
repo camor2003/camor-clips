@@ -1,12 +1,12 @@
 Loaded as API: https://black-forest-labs-flux-1-kontext-dev.hf.space
 kontext call black-forest-labs/FLUX.1-Kontext-Dev token ['input_image', 'prompt', 'seed', 'randomize_seed']
-kontext fail token You have exceeded your free ZeroGPU quota (105s requested vs. 102s left). Try again in 23:24:39. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU
+kontext fail token You have exceeded your free ZeroGPU quota (105s requested vs. 102s left). Try again in 11:48:22. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU
 Loaded as API: https://black-forest-labs-flux-1-kontext-dev.hf.space
 kontext call black-forest-labs/FLUX.1-Kontext-Dev anon ['input_image', 'prompt', 'seed', 'randomize_seed']
-kontext fail anon You have exceeded your free ZeroGPU quota (105s requested vs. 102s left). Try again in 23:24:37. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU
+kontext fail anon You have exceeded your free ZeroGPU quota (105s requested vs. 102s left). Try again in 11:48:22. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU
 pollinations kontext
 Traceback (most recent call last):
-  File "/home/runner/work/camor-clips/camor-clips/tools/aichar/portraits.py", line 65, in <module>
+  File "/home/runner/work/camor-clips/camor-clips/tools/aichar/portraits.py", line 78, in <module>
     poll(v['prompt'], v.get('seed', 7), out, v['ref'])
     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/camor-clips/camor-clips/tools/aichar/portraits.py", line 32, in poll
