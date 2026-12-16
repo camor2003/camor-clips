@@ -1,0 +1,11 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/hf_gen.py RAW: extreme close-up of a beautiful young woman with long dark hair crying silently, tears on her cheeks, glossy eyes looking slightly up, warm golden candle light in a dark room, shallow depth of field, emotional 
+Loaded as API: https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space
+zerogpu-aoti/wan2-2-fp8da-aoti-faster endpoints: {'/generate_video': ['input_image', 'prompt', 'steps', 'negative_prompt', 'duration_seconds', 'guidance_scale', 'guidance_scale_2', 'seed', 'randomize_seed']}
+call zerogpu-aoti/wan2-2-fp8da-aoti-faster /generate_video ['input_image', 'prompt', 'duration_seconds', 'seed', 'randomize_seed']
+result ('/tmp/gradio/b3f0f96b93bb8cbb818e0bfe773aa0be45d1e40182e4b0245ae0fa643ddeb1a0/tmpon20kdeg.mp4', 77)
+video from zerogpu-aoti/wan2-2-fp8da-aoti-faster
+ok work_falling-into-you-44-ai-tears/src0.mp4 src 5.0625 stretch 1.4814814814814814
++ ffmpeg -y -v error -ss 0 -t 7.5 -i work_falling-into-you-44-ai-tears/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=0.9:gamma=0.95,colorbalance=rs=0.04:bs=-0.03,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset
++ ffmpeg -y -v error -f concat -safe 0 -i work_falling-into-you-44-ai-tears/list.txt -c copy work_falling-into-you-44-ai-tears/video.mp4
++ ffmpeg -y -v error -i work_falling-into-you-44-ai-tears/video.mp4 -loop 1 -t 2.02 -i work_falling-into-you-44-ai-tears/t0.png -loop 1 -t 2.37 -i work_falling-into-you-44-ai-tears/t1.png -loop 1 -t 3.1900000000000004 -i work_falling-into-you-44-ai-tears/t2.png -ss 133.3 -t 7.5 -i tools/falling-into-y
+done falling-into-you-44-ai-tears
