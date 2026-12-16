@@ -8,11 +8,13 @@ TOKEN = os.environ.get('HF_TOKEN', '').strip()
 HERE = os.path.dirname(os.path.abspath(__file__))
 CHAR = open(os.path.join(HERE, 'character.txt')).read().strip()
 scene, seed, dur, out = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
+RAW = scene.startswith('RAW:')
+if RAW: scene = scene[4:].strip()
 still = out + '.still.jpg'
 
 def pollinations():
     url = ('https://image.pollinations.ai/prompt/' + urllib.parse.quote(
-        'realistic cinematic film still, ' + CHAR + ', ' + scene +
+        'realistic cinematic film still, ' + ('' if RAW else CHAR + ', ') + scene +
         ', moody night, 35mm film, high detail, vertical, no text') + f'?width=576&height=1024&seed={seed}&nologo=true&model=flux')
     for a in range(6):
         try:
@@ -42,7 +44,8 @@ def find_video(res):
             if r: return r
     return None
 
-MOTION = scene + '. The masked man moves naturally and slowly, subtle cinematic camera push-in, realistic, no morphing.'
+MOTION = scene + ('. Natural subtle realistic motion, tears slowly rolling down, slow cinematic push-in, no morphing.' if RAW else
+                  '. The masked man moves naturally and slowly, subtle cinematic camera push-in, realistic, no morphing.')
 SPACES = ['zerogpu-aoti/wan2-2-fp8da-aoti-faster', 'r3gm/wan2-2-fp8da-aoti-preview',
           'Lightricks/ltx-video-distilled', 'multimodalart/wan2-1-fast']
 
