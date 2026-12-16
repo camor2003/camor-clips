@@ -1,0 +1,4 @@
+{"name": "falling-into-you-42-hf-mask-test",
+ "song": "tools/falling-into-you/Falling_Into_You.flac", "song_start": 133.3,
+ "hook": "who did you think of\nat 0:03?", "hook_size": 66, "auto_lyrics": true,
+ "clips": [{"hf_scene": "standing alone on a wet neon-lit city street at night in light rain, facing the camera, medium shot", "seed": 2003, "dur": 7.5}]}
