@@ -1,4 +1,15 @@
-{"name": "falling-into-you-41-fal-mask-test",
- "song": "tools/falling-into-you/Falling_Into_You.flac", "song_start": 133.3,
- "hook": "who did you think of\nat 0:03?", "hook_size": 66, "auto_lyrics": true,
- "clips": [{"fal_scene": "He stands alone on a wet neon-lit city street at night in light rain, slowly raises his head and looks straight into the camera", "dur": 7.5}]}
+{
+ "name": "falling-into-you-41-fal-mask-test",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "who did you think of\nat 0:03?",
+ "hook_size": 66,
+ "auto_lyrics": true,
+ "clips": [
+  {
+   "fal_scene": "He stands alone on a wet neon-lit city street at night in light rain, slowly raises his head and looks straight into the camera",
+   "dur": 7.5
+  }
+ ],
+ "rev": 2
+}
