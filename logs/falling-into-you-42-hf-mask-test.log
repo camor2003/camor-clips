@@ -1,0 +1,11 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/hf_gen.py standing alone on a wet neon-lit city street at night in light rain, facing the camera, medium shot 2003 7.5 work_falling-into-you-42-hf-mask-test/src0.mp4
+Loaded as API: https://zerogpu-aoti-wan2-2-fp8da-aoti-faster.hf.space
+zerogpu-aoti/wan2-2-fp8da-aoti-faster endpoints: {'/generate_video': ['input_image', 'prompt', 'steps', 'negative_prompt', 'duration_seconds', 'guidance_scale', 'guidance_scale_2', 'seed', 'randomize_seed']}
+call zerogpu-aoti/wan2-2-fp8da-aoti-faster /generate_video ['input_image', 'prompt', 'duration_seconds', 'seed', 'randomize_seed']
+result ('/tmp/gradio/f26357ef18fb6f0d0d8190a5ee913ace1f539f3ab6ee0813d9f64b3568122c21/tmpyv1z609t.mp4', 2003)
+video from zerogpu-aoti/wan2-2-fp8da-aoti-faster
+ok work_falling-into-you-42-hf-mask-test/src0.mp4 src 5.0625 stretch 1.4814814814814814
++ ffmpeg -y -v error -ss 0 -t 7.5 -i work_falling-into-you-42-hf-mask-test/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_f
++ ffmpeg -y -v error -f concat -safe 0 -i work_falling-into-you-42-hf-mask-test/list.txt -c copy work_falling-into-you-42-hf-mask-test/video.mp4
++ ffmpeg -y -v error -i work_falling-into-you-42-hf-mask-test/video.mp4 -loop 1 -t 7.5 -i work_falling-into-you-42-hf-mask-test/hook.png -loop 1 -t 2.02 -i work_falling-into-you-42-hf-mask-test/t1.png -loop 1 -t 2.37 -i work_falling-into-you-42-hf-mask-test/t2.png -loop 1 -t 3.1900000000000004 -i work
+done falling-into-you-42-hf-mask-test
