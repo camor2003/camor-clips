@@ -27,7 +27,7 @@ jobs:
           for j in jobs/*.json; do
             n=$(python -c "import json,sys;print(json.load(open('$j'))['name'])")
             [ -f "$n.mp4" ] && continue
-            timeout 900 python tools/realistic/make.py "$j" || echo "FAILED $j"
+            mkdir -p logs; timeout 1500 python tools/realistic/make.py "$j" > "logs/$n.log" 2>&1 || echo "FAILED $j" | tee -a "logs/$n.log"; tail -5 "logs/$n.log"
           done
       - name: covers
         run: |
@@ -41,11 +41,13 @@ jobs:
         run: |
           git config user.name "clip-bot"
           git config user.email "clip-bot@users.noreply.github.com"
-          mkdir -p /tmp/out /tmp/cov && cp *.mp4 /tmp/out/ 2>/dev/null || true; cp tools/aichar/master.jpg /tmp/master.jpg 2>/dev/null || true; for d in work_*; do cp $d/*.still.jpg /tmp/cov/ 2>/dev/null || true; done; cp covers/*.jpg /tmp/cov/ 2>/dev/null || true
+          mkdir -p /tmp/out /tmp/cov && cp *.mp4 /tmp/out/ 2>/dev/null || true; cp tools/aichar/master.jpg /tmp/master.jpg 2>/dev/null || true; for d in work_*; do cp $d/*.still.jpg /tmp/cov/ 2>/dev/null || true; done; cp covers/*.jpg /tmp/cov/ 2>/dev/null || true; cp -r logs /tmp/logs 2>/dev/null || true
           git fetch -q origin falling-into-you && git reset -q --hard origin/falling-into-you
           for f in /tmp/out/*.mp4; do [ -f "$(basename $f)" ] || cp "$f" .; done
           mkdir -p covers; for f in /tmp/cov/*.jpg; do [ -f "$f" ] || continue; [ -f "covers/$(basename $f)" ] || cp "$f" covers/; done
           [ -f /tmp/master.jpg ] && [ ! -f tools/aichar/master.jpg ] && cp /tmp/master.jpg tools/aichar/master.jpg
+          mkdir -p logs; cp /tmp/logs/*.log logs/ 2>/dev/null || true
+          git add logs 2>/dev/null || true
           git add *.mp4 covers tools/aichar/master.jpg 2>/dev/null || git add *.mp4 covers || true
           git diff --cached --quiet && exit 0
           git commit -m "Render clips"
