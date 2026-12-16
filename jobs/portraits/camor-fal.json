@@ -1,0 +1,15 @@
+{
+ "name": "camor-fal",
+ "variants": [
+  {
+   "engine": "fal",
+   "ref": "tools/aichar/master.jpg",
+   "prompt": "Keep exactly the same young man from the reference image: same face shape, same short dark curly hair with skin fade, same black cloth face mask over nose and mouth, same black headphones around his neck, same silver chain, same black bomber jacket, black cargo pants and chunky black sneakers. He stands on a huge arena concert stage at night singing into a handheld microphone, a giant crowd with thousands of phone flashlights behind him, blue and white stage lights, haze, photorealistic concert photograph, vertical 9:16."
+  },
+  {
+   "engine": "fal",
+   "ref": "tools/aichar/master.jpg",
+   "prompt": "Keep exactly the same young man from the reference image: same face shape, same short dark curly hair with skin fade, same black cloth face mask over nose and mouth, same black headphones around his neck, same silver chain, same black bomber jacket, black cargo pants and chunky black sneakers. Close-up portrait: he sings emotionally into a microphone with eyes closed, warm golden stage light on his face, bokeh crowd lights behind, photorealistic, cinematic, vertical 9:16."
+  }
+ ]
+}
