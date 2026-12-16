@@ -1,0 +1,21 @@
+{
+ "name": "camor-look",
+ "variants": [
+  {
+   "prompt": "professional concert photography, cinematic, photorealistic, 85mm, shallow depth of field, a male singer named CAMOR on a big arena stage holding a microphone, huge crowd with phone flashlights behind in bokeh, dramatic stage lights, wearing a long black wool coat with a big black hood and a glossy smooth black full-face mask with no features, black gloves, centered medium shot, vertical",
+   "seed": 2003
+  },
+  {
+   "prompt": "professional concert photography, cinematic, photorealistic, 85mm, shallow depth of field, a male singer named CAMOR on a big arena stage holding a microphone, huge crowd with phone flashlights behind in bokeh, dramatic stage lights, wearing a black oversized fluffy faux-fur hooded coat and a black knitted balaclava that shows only his eyes, black gloves, centered medium shot, vertical",
+   "seed": 2003
+  },
+  {
+   "prompt": "professional concert photography, cinematic, photorealistic, 85mm, shallow depth of field, a male singer named CAMOR on a big arena stage holding a microphone, huge crowd with phone flashlights behind in bokeh, dramatic stage lights, wearing a black hooded long coat and a mirror-polished chrome silver full-face mask reflecting the stage lights, centered medium shot, vertical",
+   "seed": 2003
+  },
+  {
+   "prompt": "professional concert photography, cinematic, photorealistic, 85mm, shallow depth of field, a male singer named CAMOR on a big arena stage holding a microphone, huge crowd with phone flashlights behind in bokeh, dramatic stage lights, wearing a black hooded long coat and a white porcelain full-face mask with a thin golden crack across it, black gloves, centered medium shot, vertical",
+   "seed": 2003
+  }
+ ]
+}
