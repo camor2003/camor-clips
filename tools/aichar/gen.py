@@ -27,7 +27,7 @@ else:
     sys.exit('image generation failed')
 FPS = 30; n = int(dur * FPS) + 2
 z = {'in': "zoom='1.0+0.10*on/%d'" % n, 'out': "zoom='1.10-0.10*on/%d'" % n}[motion]
-vf = (f"scale=1620:2880:flags=lanczos,unsharp=5:5:0.8,"
+vf = (f"crop=iw*0.92:ih*0.92:iw*0.04:0,scale=1620:2880:force_original_aspect_ratio=increase:flags=lanczos,crop=1620:2880,unsharp=5:5:0.8,"
       f"zoompan={z}:x='iw/2-(iw/zoom/2)+6*sin(on/17)':y='ih/2-(ih/zoom/2)+5*cos(on/23)':d={n}:s=1080x1920:fps={FPS},"
       f"eq=brightness='0.015*sin(2*PI*t*0.7)':eval=frame")
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-i', img, '-vf', vf, '-t', str(dur),
