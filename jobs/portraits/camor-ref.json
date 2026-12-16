@@ -4,12 +4,15 @@
   {
    "ref": "tools/aichar/master.jpg",
    "seed": 11,
-   "prompt": "Keep exactly the same man, same face mask, hair, headphones, chain and black clothes. Put him on a huge arena concert stage at night singing into a microphone, a giant crowd with thousands of phone flashlights behind him, blue and white stage lights, photorealistic concert photo, vertical"
+   "prompt": "Keep exactly the same man, same face mask, hair, headphones, chain and black clothes. Put him on a huge arena concert stage at night singing into a microphone, a giant crowd with thousands of phone flashlights behind him, blue and white stage lights, photorealistic concert photo, vertical",
+   "no_fallback_without_ref": true
   },
   {
    "ref": "tools/aichar/master.jpg",
    "seed": 12,
-   "prompt": "Keep exactly the same man, same face mask, hair, headphones, chain and black clothes. Close-up portrait of him singing emotionally into a microphone with eyes closed on stage, warm golden stage light, bokeh of crowd lights behind, photorealistic, vertical"
+   "prompt": "Keep exactly the same man, same face mask, hair, headphones, chain and black clothes. Close-up portrait of him singing emotionally into a microphone with eyes closed on stage, warm golden stage light, bokeh of crowd lights behind, photorealistic, vertical",
+   "no_fallback_without_ref": true
   }
- ]
+ ],
+ "rev": 2
 }
