@@ -1,9 +1,35 @@
-{"name": "falling-into-you-40-ai-mask-test",
- "song": "tools/falling-into-you/Falling_Into_You.flac", "song_start": 133.3,
- "hook": "who did you think of\nat 0:03?", "hook_size": 66, "auto_lyrics": true,
+{
+ "name": "falling-into-you-40-ai-mask-test",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 133.3,
+ "hook": "who did you think of\nat 0:03?",
+ "hook_size": 66,
+ "auto_lyrics": true,
  "clips": [
-  {"ai_prompt": "standing alone on a rainy neon-lit city street at night, wet asphalt reflections, looking straight into the camera", "seed": 2003, "dur": 1.9, "motion": "in"},
-  {"ai_prompt": "sitting in the driver seat of a car at night, city lights bokeh through the rainy windshield, face lit by blue dashboard light", "seed": 2003, "dur": 1.9, "motion": "out"},
-  {"ai_prompt": "standing by a large window at night, rain drops on the glass, cold blue moonlight, hand touching the glass", "seed": 2003, "dur": 1.85, "motion": "in"},
-  {"ai_prompt": "on a rooftop at night above a glowing city skyline, wind in the hoodie, looking straight into the camera, close-up", "seed": 2003, "dur": 1.85, "motion": "in"}
- ]}
+  {
+   "ai_prompt": "standing alone on a rainy neon-lit city street at night, wet asphalt reflections, looking straight into the camera",
+   "seed": 2003,
+   "dur": 1.9,
+   "motion": "in"
+  },
+  {
+   "ai_prompt": "sitting in the driver seat of a car at night, city lights bokeh through the rainy windshield, face lit by blue dashboard light",
+   "seed": 2003,
+   "dur": 1.9,
+   "motion": "out"
+  },
+  {
+   "ai_prompt": "standing by a large window at night, rain drops on the glass, cold blue moonlight, hand touching the glass",
+   "seed": 2003,
+   "dur": 1.85,
+   "motion": "in"
+  },
+  {
+   "ai_prompt": "on a rooftop at night above a glowing city skyline, wind in the hoodie, looking straight into the camera, close-up",
+   "seed": 2003,
+   "dur": 1.85,
+   "motion": "in"
+  }
+ ],
+ "rev": 2
+}
