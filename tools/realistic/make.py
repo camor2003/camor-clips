@@ -21,6 +21,9 @@ def run(cmd):
 segs = []
 for i, c in enumerate(job['clips']):
     src = f'{work}/src{i}'
+    if not os.path.exists(src) and c.get('hf_scene'):
+        run(['python', os.path.join(ROOT, '..', 'aichar', 'hf_gen.py'), c['hf_scene'], str(c.get('seed', 2003)), str(c['dur']), src + '.mp4'])
+        os.rename(src + '.mp4', src)
     if not os.path.exists(src) and c.get('fal_scene'):
         run(['python', os.path.join(ROOT, '..', 'aichar', 'fal_gen.py'), c['fal_scene'], str(c['dur']), src + '.mp4'])
         os.rename(src + '.mp4', src)

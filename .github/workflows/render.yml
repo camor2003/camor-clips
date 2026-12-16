@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg || (sleep 20; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg)
-      - run: pip install -q pillow numpy
+      - run: pip install -q pillow numpy gradio_client
       - name: align lyrics (once)
         run: |
           if [ ! -f tools/falling-into-you/lines.json ]; then
@@ -23,6 +23,7 @@ jobs:
       - name: render pending jobs
         env:
           FAL_KEY: ${{ secrets.FAL_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           for j in jobs/*.json; do
             n=$(python -c "import json,sys;print(json.load(open('$j'))['name'])")
