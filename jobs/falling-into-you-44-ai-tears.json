@@ -1,0 +1,5 @@
+{"name": "falling-into-you-44-ai-tears",
+ "song": "tools/falling-into-you/Falling_Into_You.flac", "song_start": 133.3, "auto_lyrics": true,
+ "lyric_y": 1480, "lyric_size": 64,
+ "grade": "eq=contrast=1.1:saturation=0.9:gamma=0.95,colorbalance=rs=0.04:bs=-0.03",
+ "clips": [{"hf_scene": "RAW: extreme close-up of a beautiful young woman with long dark hair crying silently, tears on her cheeks, glossy eyes looking slightly up, warm golden candle light in a dark room, shallow depth of field, emotional movie scene", "seed": 77, "dur": 7.5}]}
