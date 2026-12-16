@@ -31,7 +31,10 @@ def first(options):
             print('fal:', ep, flush=True)
             return pick(call(ep, payload))
         except Exception as e:
-            last = e; print('  failed:', str(e)[:300], flush=True)
+            body = ''
+            try: body = e.read().decode()[:400]
+            except Exception: pass
+            last = e; print('  failed:', str(e)[:200], body, flush=True)
     raise SystemExit(f'all endpoints failed: {last}')
 
 def get(url, path):
