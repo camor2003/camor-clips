@@ -28,7 +28,7 @@ jobs:
           for j in jobs/*.json; do
             n=$(python -c "import json,sys;print(json.load(open('$j'))['name'])")
             [ -f "$n.mp4" ] && continue
-            mkdir -p logs; timeout 1500 python tools/realistic/make.py "$j" > "logs/$n.log" 2>&1 || echo "FAILED $j" | tee -a "logs/$n.log"; tail -5 "logs/$n.log"
+            mkdir -p logs; timeout 3600 python tools/realistic/make.py "$j" > "logs/$n.log" 2>&1 || echo "FAILED $j" | tee -a "logs/$n.log"; tail -5 "logs/$n.log"
           done
       - name: portraits
         env:
