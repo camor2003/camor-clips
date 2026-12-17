@@ -1,0 +1,48 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py He stands alone on a huge arena stage, seen from far behind the crowd, tens of thousands of people holding up phone flashlights like a sea of stars, blue stage beams, haze, epic wide shot 3.2 work_falling-into-you-
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src0.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a young woman with long dark hair alone in a packed concert crowd, holding up her phone flashlight, eyes glossy with tears, looking up at the stage, warm stage light on her face, shallow depth of field, concer
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src1.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src1 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Close-up: he sings emotionally into a handheld microphone on stage with eyes closed, warm golden stage light, crowd lights blurred behind 3.2 work_falling-into-you-50-story-she-came-alone/src2.mp4
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src2.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src2 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: extreme close-up of the same young woman with long dark hair in a concert crowd, a single tear rolling down her cheek, lips slightly parted singing along, phone lights bokeh behind, emotional 3.2 work_falling-
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src3.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src3 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py On stage he stops singing and points his hand toward someone in the crowd, spotlight on him, crowd lights behind, medium shot 3.2 work_falling-into-you-50-story-she-came-alone/src4.mp4
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src4.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src4 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a concert security guard helps a young woman with long dark hair climb over the front barrier toward the stage, crowd around cheering with phones up, she covers her mouth in disbelief, concert photography 3.2 
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src5.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src5 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py On stage under a white spotlight he gently hugs a young woman with long dark hair who is crying on his shoulder, thousands of phone lights behind, medium shot 3.2 work_falling-into-you-50-story-she-came-alone/src6.
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src6.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src6 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a middle-aged woman in a concert crowd crying with her hand over her mouth, phone flashlight in her other hand, warm stage light, emotional close-up 3.2 work_falling-into-you-50-story-she-came-alone/src7.mp4
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src7.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src7 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Seen from behind him on stage: he stands with arms slightly open facing a gigantic crowd with thousands of phone flashlights, blue light beams, haze, epic wide shot 3.2 work_falling-into-you-50-story-she-came-alone
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-50-story-she-came-alone/src8.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-50-story-she-came-alone/src8 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=1.05,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fall
++ ffmpeg -y -v error -f concat -safe 0 -i work_falling-into-you-50-story-she-came-alone/list.txt -c copy work_falling-into-you-50-story-she-came-alone/video.mp4
++ ffmpeg -y -v error -i work_falling-into-you-50-story-she-came-alone/video.mp4 -loop 1 -t 2.5300000000000002 -i work_falling-into-you-50-story-she-came-alone/t0.png -loop 1 -t 2.37 -i work_falling-into-you-50-story-she-came-alone/t1.png -loop 1 -t 3.1899999999999995 -i work_falling-into-you-50-story-
+done falling-into-you-50-story-she-came-alone
