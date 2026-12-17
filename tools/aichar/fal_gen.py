@@ -42,6 +42,8 @@ def get(url, path):
         open(path, 'wb').write(r.read())
 
 scene, dur, out = sys.argv[1], float(sys.argv[2]), sys.argv[3]
+RAW = scene.startswith('RAW:')
+if RAW: scene = scene[4:].strip()
 img_pick = lambda r: r['images'][0]['url']
 if not os.path.exists(MASTER):
     url = first([
@@ -52,8 +54,11 @@ if not os.path.exists(MASTER):
     get(url, MASTER); ref = url
 else:
     ref = MASTER_URL
-still = first([
-    ('fal-ai/nano-banana/edit', {'prompt': f'Same person, same mask and same clothes as in the reference image. {scene}. '
+still = first([('fal-ai/flux/dev', {'prompt': 'photorealistic cinematic film still, ' + scene + ', vertical, no text',
+                                     'image_size': 'portrait_16_9', 'num_images': 1}, img_pick)]) if RAW else first([
+    ('fal-ai/nano-banana/edit', {'prompt': 'Keep exactly the same young man from the reference image: same face, short dark curly hair with skin fade, '
+                                 'black cloth face mask over nose and mouth, black headphones around neck, silver chain, black bomber jacket, black cargo pants, '
+                                 f'chunky black sneakers. {scene}. '
                                  'Realistic cinematic photo, vertical 9:16, night, moody light, no text.',
                                  'image_urls': [ref], 'num_images': 1, 'aspect_ratio': '9:16'}, img_pick),
     ('fal-ai/flux-pro/kontext', {'prompt': f'Keep the same person, mask and clothes. {scene}. realistic cinematic photo, vertical',

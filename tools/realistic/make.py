@@ -49,7 +49,7 @@ total = sum(c['dur'] for c in job['clips'])
 def text_png(text, path, big=False):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     fs = 150 if big else job.get('lyric_size', 98); lh = 170 if big else int(fs * 1.22)
-    font = ImageFont.truetype(os.path.join(FONTS, 'Anton-Regular.ttf' if big else 'Cardo-Italic.ttf'), fs)
+    font = ImageFont.truetype(os.path.join(FONTS, 'Anton-Regular.ttf' if big else job.get('lyric_font', 'Cardo-Italic.ttf')), fs)
     lines = text.split('\n'); y = (820 if big else job.get('lyric_y', 1060)) - (len(lines)-1)*lh//2
     for ln in lines:
         for layer, col in ((sh, (0, 0, 0, 200)), (im, (255, 250, 242, 255))):
