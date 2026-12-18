@@ -1,73 +1,0 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Selected model is a bag of 1 models. You will see that many progress bars per track.
-Separated tracks will be stored in /tmp/sep/htdemucs
-Separating track tools/lock-in/Lock_In.flac
-  0%|                                                                                  | 0.0/117.0 [00:00<?, ?seconds/s]  5%|███▋                                                                     | 5.85/117.0 [00:02<00:55,  2.01seconds/s] 10%|███████▎                                                                 | 11.7/117.0 [00:05<00:48,  2.15seconds/s] 15%|████████▊                                                  | 17.549999999999997/117.0 [00:07<00:43,  2.26seconds/s] 20%|██████████████▌                                                          | 23.4/117.0 [00:10<00:40,  2.30seconds/s] 25%|██████████████████                                                      | 29.25/117.0 [00:12<00:37,  2.32seconds/s] 30%|█████████████████▋                                         | 35.099999999999994/117.0 [00:15<00:35,  2.34seconds/s] 35%|████████████████████▋                                      | 40.949999999999996/117.0 [00:17<00:32,  2.35seconds/s] 40%|█████████████████████████████▏                                           | 46.8/117.0 [00:20<00:29,  2.36seconds/s] 45%|████████████████████████████████▍                                       | 52.65/117.0 [00:22<00:27,  2.34seconds/s] 50%|████████████████████████████████████▌                                    | 58.5/117.0 [00:25<00:24,  2.34seconds/s] 55%|███████████████████████████████████████▌                                | 64.35/117.0 [00:27<00:22,  2.34seconds/s] 60%|███████████████████████████████████▉                        | 70.19999999999999/117.0 [00:30<00:19,  2.34seconds/s] 65%|██████████████████████████████████████████████▊                         | 76.05/117.0 [00:32<00:17,  2.33seconds/s] 70%|██████████████████████████████████████████                  | 81.89999999999999/117.0 [00:35<00:15,  2.32seconds/s] 75%|██████████████████████████████████████████████████████                  | 87.75/117.0 [00:37<00:12,  2.31seconds/s] 80%|██████████████████████████████████████████████████████████▍              | 93.6/117.0 [00:40<00:10,  2.32seconds/s] 85%|██████████████████████████████████████████████████▉         | 99.44999999999999/117.0 [00:42<00:07,  2.32seconds/s] 90%|████████████████████████████████████████████████████████████████▊       | 105.3/117.0 [00:45<00:05,  2.31seconds/s] 95%|████████████████████████████████████████████████████████   | 111.14999999999999/117.0 [00:48<00:02,  2.29seconds/s]100%|████████████████████████████████████████████████████████████████████████| 117.0/117.0 [00:50<00:00,  2.31seconds/s]100%|████████████████████████████████████████████████████████████████████████| 117.0/117.0 [00:50<00:00,  2.31seconds/s]
-  0%|                                              | 0.00/1.42G [00:00<?, ?iB/s]  0%|                                     | 2.38M/1.42G [00:00<01:01, 24.8MiB/s]  2%|▌                                     | 22.9M/1.42G [00:00<00:11, 136MiB/s]  3%|▉                                     | 37.2M/1.42G [00:00<00:10, 141MiB/s]  3%|█▎                                    | 50.6M/1.42G [00:00<00:11, 132MiB/s]  4%|█▋                                    | 63.2M/1.42G [00:00<00:12, 114MiB/s]  5%|██                                    | 77.6M/1.42G [00:00<00:11, 125MiB/s]  6%|██▍                                   | 92.5M/1.42G [00:00<00:10, 134MiB/s]  7%|██▊                                   | 106M/1.42G [00:01<00:14, 96.5MiB/s]  8%|███                                   | 116M/1.42G [00:01<00:14, 95.9MiB/s]  9%|███▌                                   | 131M/1.42G [00:01<00:12, 111MiB/s] 10%|███▊                                   | 143M/1.42G [00:01<00:12, 115MiB/s] 11%|████▏                                  | 157M/1.42G [00:01<00:11, 121MiB/s] 12%|████▌                                  | 169M/1.42G [00:01<00:10, 123MiB/s] 13%|████▉                                  | 184M/1.42G [00:01<00:10, 133MiB/s] 14%|█████▎                                 | 198M/1.42G [00:01<00:09, 137MiB/s] 15%|█████▋                                 | 213M/1.42G [00:01<00:09, 142MiB/s] 16%|██████                                 | 227M/1.42G [00:01<00:09, 137MiB/s] 16%|██████▍                                | 240M/1.42G [00:02<00:11, 111MiB/s] 17%|██████▋                                | 251M/1.42G [00:02<00:11, 108MiB/s] 18%|███████                                | 265M/1.42G [00:02<00:10, 117MiB/s] 19%|███████▌                               | 283M/1.42G [00:02<00:09, 134MiB/s] 21%|████████                               | 300M/1.42G [00:02<00:08, 148MiB/s] 22%|████████▍                              | 315M/1.42G [00:02<00:08, 145MiB/s] 23%|████████▊                              | 330M/1.42G [00:02<00:07, 150MiB/s] 24%|█████████▎                             | 346M/1.42G [00:02<00:07, 154MiB/s] 25%|█████████▋                             | 363M/1.42G [00:02<00:07, 160MiB/s] 26%|██████████▏                            | 379M/1.42G [00:03<00:06, 162MiB/s] 27%|██████████▌                            | 396M/1.42G [00:03<00:06, 169MiB/s] 28%|███████████                            | 413M/1.42G [00:03<00:06, 171MiB/s] 29%|███████████▍                           | 429M/1.42G [00:03<00:06, 170MiB/s] 31%|███████████▉                           | 448M/1.42G [00:03<00:06, 175MiB/s] 32%|████████████▍                          | 464M/1.42G [00:03<00:05, 175MiB/s] 33%|████████████▉                          | 484M/1.42G [00:03<00:05, 183MiB/s] 35%|█████████████▍                         | 503M/1.42G [00:03<00:05, 189MiB/s] 36%|█████████████▉                         | 521M/1.42G [00:03<00:05, 180MiB/s] 37%|██████████████▍                        | 539M/1.42G [00:03<00:05, 178MiB/s] 38%|██████████████▉                        | 558M/1.42G [00:04<00:05, 184MiB/s] 39%|███████████████▍                       | 575M/1.42G [00:04<00:05, 177MiB/s] 41%|███████████████▊                       | 593M/1.42G [00:04<00:05, 180MiB/s] 42%|████████████████▎                      | 610M/1.42G [00:04<00:05, 178MiB/s] 43%|████████████████▊                      | 627M/1.42G [00:04<00:04, 176MiB/s] 44%|█████████████████▏                     | 644M/1.42G [00:04<00:04, 173MiB/s] 45%|█████████████████▋                     | 660M/1.42G [00:04<00:05, 165MiB/s] 46%|██████████████████                     | 676M/1.42G [00:04<00:04, 165MiB/s] 48%|██████████████████▌                    | 693M/1.42G [00:04<00:04, 165MiB/s] 49%|██████████████████▉                    | 708M/1.42G [00:05<00:05, 156MiB/s] 50%|███████████████████▍                   | 726M/1.42G [00:05<00:04, 164MiB/s] 51%|███████████████████▉                   | 744M/1.42G [00:05<00:04, 171MiB/s] 52%|████████████████████▍                  | 762M/1.42G [00:05<00:04, 176MiB/s] 53%|████████████████████▊                  | 779M/1.42G [00:05<00:04, 175MiB/s] 55%|█████████████████████▎                 | 796M/1.42G [00:05<00:04, 161MiB/s] 56%|█████████████████████▋                 | 811M/1.42G [00:05<00:04, 160MiB/s] 57%|██████████████████████▏                | 827M/1.42G [00:05<00:04, 154MiB/s] 58%|██████████████████████▌                | 842M/1.42G [00:05<00:04, 150MiB/s] 59%|██████████████████████▉                | 858M/1.42G [00:06<00:04, 156MiB/s] 60%|███████████████████████▍               | 875M/1.42G [00:06<00:03, 162MiB/s] 61%|███████████████████████▊               | 891M/1.42G [00:06<00:03, 165MiB/s] 62%|████████████████████████▎              | 909M/1.42G [00:06<00:03, 170MiB/s] 63%|████████████████████████▊              | 925M/1.42G [00:06<00:03, 154MiB/s] 65%|█████████████████████████▏             | 940M/1.42G [00:06<00:03, 141MiB/s] 66%|█████████████████████████▋             | 958M/1.42G [00:06<00:03, 154MiB/s] 67%|██████████████████████████             | 973M/1.42G [00:06<00:03, 147MiB/s] 68%|██████████████████████████▍            | 988M/1.42G [00:06<00:03, 150MiB/s] 69%|██████████████████████████▏           | 0.98G/1.42G [00:07<00:03, 140MiB/s] 70%|██████████████████████████▌           | 0.99G/1.42G [00:07<00:03, 132MiB/s] 71%|██████████████████████████▊           | 1.01G/1.42G [00:07<00:03, 133MiB/s] 72%|███████████████████████████▏          | 1.02G/1.42G [00:07<00:03, 136MiB/s] 73%|███████████████████████████▌          | 1.03G/1.42G [00:07<00:03, 129MiB/s] 73%|███████████████████████████▉          | 1.04G/1.42G [00:07<00:03, 127MiB/s] 74%|████████████████████████████▏         | 1.06G/1.42G [00:07<00:03, 128MiB/s] 75%|████████████████████████████▋         | 1.07G/1.42G [00:07<00:02, 140MiB/s] 76%|████████████████████████████▉         | 1.09G/1.42G [00:07<00:02, 139MiB/s] 77%|█████████████████████████████▍        | 1.10G/1.42G [00:07<00:02, 147MiB/s] 78%|█████████████████████████████▊        | 1.12G/1.42G [00:08<00:02, 152MiB/s] 80%|██████████████████████████████▏       | 1.13G/1.42G [00:08<00:02, 156MiB/s] 81%|██████████████████████████████▌       | 1.15G/1.42G [00:08<00:01, 156MiB/s] 82%|███████████████████████████████       | 1.16G/1.42G [00:08<00:01, 147MiB/s] 83%|███████████████████████████████▍      | 1.18G/1.42G [00:08<00:01, 152MiB/s] 84%|███████████████████████████████▊      | 1.19G/1.42G [00:08<00:01, 151MiB/s] 85%|████████████████████████████████▏     | 1.21G/1.42G [00:08<00:01, 148MiB/s] 86%|████████████████████████████████▌     | 1.22G/1.42G [00:08<00:01, 134MiB/s] 87%|████████████████████████████████▉     | 1.23G/1.42G [00:08<00:01, 141MiB/s] 88%|█████████████████████████████████▎    | 1.25G/1.42G [00:09<00:01, 135MiB/s] 89%|█████████████████████████████████▋    | 1.26G/1.42G [00:09<00:01, 140MiB/s] 90%|██████████████████████████████████    | 1.28G/1.42G [00:09<00:01, 145MiB/s] 91%|██████████████████████████████████▍   | 1.29G/1.42G [00:09<00:00, 143MiB/s] 92%|██████████████████████████████████▊   | 1.31G/1.42G [00:09<00:00, 149MiB/s] 93%|███████████████████████████████████▏  | 1.32G/1.42G [00:09<00:00, 140MiB/s] 94%|███████████████████████████████████▌  | 1.33G/1.42G [00:09<00:00, 141MiB/s] 95%|███████████████████████████████████▉  | 1.35G/1.42G [00:09<00:00, 143MiB/s] 96%|████████████████████████████████████▎ | 1.36G/1.42G [00:09<00:00, 140MiB/s] 96%|████████████████████████████████████▋ | 1.37G/1.42G [00:10<00:00, 137MiB/s] 97%|█████████████████████████████████████ | 1.39G/1.42G [00:10<00:00, 132MiB/s] 98%|█████████████████████████████████████▎| 1.40G/1.42G [00:10<00:00, 131MiB/s] 99%|█████████████████████████████████████▋| 1.41G/1.42G [00:10<00:00, 129MiB/s]100%|██████████████████████████████████████| 1.42G/1.42G [00:10<00:00, 146MiB/s]
-/home/runner/.local/lib/python3.14/site-packages/stable_whisper/whisper_word_level/original_whisper.py:249: UserWarning: FP16 is not supported on CPU; using FP32 instead
-  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
-Traceback (most recent call last):
-  File "/home/runner/.local/lib/python3.14/site-packages/torch/hub.py", line 249, in _validate_not_a_forked_repo
-    response = json.loads(_read_url(Request(url, headers=headers)))
-                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/torch/hub.py", line 230, in _read_url
-    with urlopen(url) as r:
-         ~~~~~~~^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
-    return opener.open(url, data, timeout)
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
-    response = meth(req, response)
-  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
-    response = self.parent.error(
-        'http', request, response, code, msg, hdrs)
-  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
-    return self._call_chain(*args)
-           ~~~~~~~~~~~~~~~~^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
-    result = func(*args)
-  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 403: rate limit exceeded
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/camor-clips/camor-clips/tools/align/transcribe.py", line 8, in <module>
-    r = m.transcribe(voc, vad=True)
-  File "/home/runner/.local/lib/python3.14/site-packages/stable_whisper/whisper_word_level/original_whisper.py", line 420, in transcribe_stable
-    nonspeech_predictor = NonSpeechPredictor(
-        vad=vad if suppress_silence else None,
-    ...<11 lines>...
-        min_silence_dur=min_silence_dur
-    )
-  File "/home/runner/.local/lib/python3.14/site-packages/stable_whisper/stabilization/__init__.py", line 68, in __init__
-    self._load_vad_model()
-    ~~~~~~~~~~~~~~~~~~~~^^
-  File "/home/runner/.local/lib/python3.14/site-packages/stable_whisper/stabilization/__init__.py", line 90, in _load_vad_model
-    self.vad_model = load_silero_vad_model(**self._vad_options)[0]
-                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/stable_whisper/stabilization/silero_vad.py", line 27, in load_silero_vad_model
-    model, utils = torch.hub.load(**load_kwargs)
-                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/torch/hub.py", line 661, in load
-    repo_or_dir = _get_cache_or_reload(
-        repo_or_dir,
-    ...<3 lines>...
-        skip_validation=skip_validation,
-    )
-  File "/home/runner/.local/lib/python3.14/site-packages/torch/hub.py", line 306, in _get_cache_or_reload
-    _validate_not_a_forked_repo(repo_owner, repo_name, ref)
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/torch/hub.py", line 252, in _validate_not_a_forked_repo
-    del headers["Authorization"]
-        ~~~~~~~^^^^^^^^^^^^^^^^^
-KeyError: 'Authorization'
-[aost#0:0/pcm_s16le @ 0x564d95a02b80] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/s16le @ 0x564d95a02800] Error muxing a packet
-[out#0/s16le @ 0x564d95a02800] Task finished with error code: -32 (Broken pipe)
-[out#0/s16le @ 0x564d95a02800] Terminating thread with return code -32 (Broken pipe)
-[out#0/s16le @ 0x564d95a02800] Error writing trailer: Broken pipe
-[out#0/s16le @ 0x564d95a02800] Error closing file: Broken pipe
-FAILED
