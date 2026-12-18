@@ -68,3 +68,10 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 - Lock In 01 (dark red): avg 2.9 s (best ever), first share ever.
 - Change: start on the strongest close-up/emotional moment, song starts right on the vocal hook, 4 scenes (~18 s) → higher completion and ~$1.3/video (fits budget ~1/day).
 - Test: night slot 03:00 (Dec 16 night post = 762 views).
+
+## Trend formats to replicate (research 2026-12-18; re-check weekly: virlo.ai/trends, socialpilot.co/blog/tiktok-trends, blog.mean.ceo)
+- AI concert stage (viral since Sept, ~6M views origin): 10 s, blue curved LED wall, truss, spotlights, phone-light crowd; wide → close-up lean → arm up on drop. → lock-in-02.
+- "Theater audience going insane" (Gemini AI template): dark cinema audience reacting/crying/cheering at a giant screen showing the artist. → 54.
+- "My person through every season" / "random day in…" month recaps: couple montage by season/month. → 53.
+- Dark moody slow edits ("Music All Over Her Body"): fits Lock In.
+- Wearing vs styling beat transition (fading): CAMOR hoodie → full look on Lock In drop (needs on-beat cut; user dislikes hard cuts → use quick 0.3 s flash dissolve).

@@ -1,0 +1,26 @@
+{
+ "name": "falling-into-you-54-theater",
+ "cache": "falling-into-you-54-theater",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 132.6,
+ "xfade": 0.8,
+ "grain": 4,
+ "clips": [
+  {
+   "fal_scene": "RAW: a packed dark movie theater, hundreds of people in red velvet seats staring up at the giant glowing screen in awe, faces lit blue by the screen, some covering their mouths, slow push-in from the front. Slow smooth cinematic camera movement, realistic, dark cinema theater lit only by the giant screen.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "He appears huge on a giant cinema screen singing into a microphone under golden stage light, seen from the back of a dark packed movie theater with audience silhouettes in the foreground. Slow smooth cinematic camera movement, realistic, dark cinema theater lit only by the giant screen.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "RAW: close-up of a young woman in a dark movie theater seat crying while watching the screen, hand over her mouth, tears glistening in the screen light, people beside her raising phone flashlights. Slow smooth cinematic camera movement, realistic, dark cinema theater lit only by the giant screen.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "RAW: the whole movie theater audience stands up cheering and waving phone flashlights toward the giant screen, some people hugging and crying, wide shot from the side. Slow smooth cinematic camera movement, realistic, dark cinema theater lit only by the giant screen.",
+   "dur": 5.2
+  }
+ ]
+}

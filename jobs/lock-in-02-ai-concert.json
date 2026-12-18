@@ -1,0 +1,19 @@
+{
+ "name": "lock-in-02-ai-concert",
+ "cache": "lock-in-02-ai-concert",
+ "song": "tools/lock-in/Lock_In.flac",
+ "song_start": 47.5,
+ "xfade": 0.5,
+ "grain": 4,
+ "grade": "eq=contrast=1.06:saturation=1.05",
+ "clips": [
+  {
+   "fal_scene": "Wide shot: he raps into a handheld microphone and bounces at the front of a huge night outdoor stage with a curved blue LED wall, steel truss towers and white spotlights, a massive crowd holding phone flashlights in front. Realistic concert footage look, energetic natural motion.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Close-up: he leans low toward the crowd rapping hard into the handheld microphone, then throws one arm up high as the crowd's phone lights rise, blue LED wall and white spotlights behind him. Realistic concert footage look, energetic natural motion.",
+   "dur": 5.2
+  }
+ ]
+}
