@@ -1,56 +1,17 @@
-+ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Epic night shot of a gigantic open-air concert crowd holding thousands of phone flashlights like stars, he stands small and alone in a single white spotlight on the distant stage, haze, slow aerial push-in. Slow sm
-fal: fal-ai/nano-banana/edit
-fal: fal-ai/minimax/hailuo-02/standard/image-to-video
-ok work_falling-into-you-52-cinematic-last-song/src0.mp4 src 5.875 stretch 1.0
+cached clipcache/falling-into-you-52-cinematic-last-song/src0.mp4
 + ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-52-cinematic-last-song/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v li
-+ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Backstage: he walks slowly down a dark concrete corridor toward a bright stage light at the end, the roar of the crowd ahead, camera follows from behind, moody. Slow smooth cinematic camera movement, natural realis
-fal: fal-ai/nano-banana/edit
-fal: fal-ai/minimax/hailuo-02/standard/image-to-video
-ok work_falling-into-you-52-cinematic-last-song/src1.mp4 src 5.875 stretch 1.0
+cached clipcache/falling-into-you-52-cinematic-last-song/src1.mp4
 + ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-52-cinematic-last-song/src1 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v li
-+ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a young woman with long dark hair in a dense concert crowd at night holding up her phone flashlight, eyes glistening with tears, warm stage light on her face, slow push-in close-up. Slow smooth cinematic camer
-fal: fal-ai/flux/dev
-fal: fal-ai/minimax/hailuo-02/standard/image-to-video
-ok work_falling-into-you-52-cinematic-last-song/src2.mp4 src 5.875 stretch 1.0
+cached clipcache/falling-into-you-52-cinematic-last-song/src2.mp4
 + ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-52-cinematic-last-song/src2 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v li
-+ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Close-up: he sings emotionally into a handheld microphone with eyes closed under warm golden stage light, tiny dust and haze in the beam, phone lights blurred behind. Slow smooth cinematic camera movement, natural 
-fal: fal-ai/nano-banana/edit
-fal: fal-ai/minimax/hailuo-02/standard/image-to-video
-ok work_falling-into-you-52-cinematic-last-song/src3.mp4 src 5.875 stretch 1.0
+cached clipcache/falling-into-you-52-cinematic-last-song/src3.mp4
 + ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-52-cinematic-last-song/src3 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v li
-+ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: in a night concert crowd a young man gently takes a young woman's hand, she leans her head on his shoulder, phone flashlights all around, warm golden light, intimate medium shot. Slow smooth cinematic camera m
-fal: fal-ai/flux/dev
-fal: fal-ai/minimax/hailuo-02/standard/image-to-video
-ok work_falling-into-you-52-cinematic-last-song/src4.mp4 src 5.875 stretch 1.0
+cached clipcache/falling-into-you-52-cinematic-last-song/src4.mp4
 + ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-52-cinematic-last-song/src4 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v li
-+ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py At the edge of the stage he kneels down and reaches his hand toward a crying girl in the front row whose fingertips touch his hand, spotlight, crowd lights behind. Slow smooth cinematic camera movement, natural rea
-fal: fal-ai/nano-banana/edit
-fal: fal-ai/minimax/hailuo-02/standard/image-to-video
-ok work_falling-into-you-52-cinematic-last-song/src5.mp4 src 5.875 stretch 1.0
+cached clipcache/falling-into-you-52-cinematic-last-song/src5.mp4
 + ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-52-cinematic-last-song/src5 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v li
-+ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Seen from behind him on the stage: he stands still with the microphone lowered facing an endless sea of phone flashlights, blue haze and light beams, slow pull-back wide shot. Slow smooth cinematic camera movement,
-fal: fal-ai/nano-banana/edit
-fal: fal-ai/minimax/hailuo-02/standard/image-to-video
-ok work_falling-into-you-52-cinematic-last-song/src6.mp4 src 5.875 stretch 1.0
+cached clipcache/falling-into-you-52-cinematic-last-song/src6.mp4
 + ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-52-cinematic-last-song/src6 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v li
 + ffmpeg -y -v error -i work_falling-into-you-52-cinematic-last-song/seg0.mp4 -i work_falling-into-you-52-cinematic-last-song/seg1.mp4 -i work_falling-into-you-52-cinematic-last-song/seg2.mp4 -i work_falling-into-you-52-cinematic-last-song/seg3.mp4 -i work_falling-into-you-52-cinematic-last-song/seg4.
-+ ffmpeg -y -v error -i work_falling-into-you-52-cinematic-last-song/video.mp4 -ss 129.6 -t 31.599999999999998 -i tools/falling-into-you/Falling_Into_You.flac -filter_complex [1:a]afade=t=in:d=0.15,afade=t=out:st=30.999999999999996:d=0.6[a] -map [0:v] -map [a] -t 31.599999999999998 -c:v libx264 -prese
-[out#0/mp4 @ 0x5588850dda80] Output with label '0:v' does not exist in any defined filter graph, or was already used elsewhere.
-Error opening output file falling-into-you-52-cinematic-last-song.mp4.
-Error opening output files: Invalid argument
-Traceback (most recent call last):
-  File "/home/runner/work/camor-clips/camor-clips/tools/realistic/make.py", line 120, in <module>
-    run(['ffmpeg', '-y', '-v', 'error', *inputs, '-filter_complex', ';'.join(fc), '-map', last, '-map', '[a]',
-    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-         '-t', str(total), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '12M', '-bufsize', '24M',
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-         '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', f"{job['name']}.mp4"])
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/camor-clips/camor-clips/tools/realistic/make.py", line 18, in run
-    print('+', ' '.join(cmd)[:300], flush=True); subprocess.run(cmd, check=True)
-                                                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/subprocess.py", line 578, in run
-    raise CalledProcessError(retcode, process.args,
-                             output=stdout, stderr=stderr)
-subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-i', 'work_falling-into-you-52-cinematic-last-song/video.mp4', '-ss', '129.6', '-t', '31.599999999999998', '-i', 'tools/falling-into-you/Falling_Into_You.flac', '-filter_complex', '[1:a]afade=t=in:d=0.15,afade=t=out:st=30.999999999999996:d=0.6[a]', '-map', '[0:v]', '-map', '[a]', '-t', '31.599999999999998', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', 'falling-into-you-52-cinematic-last-song.mp4']' returned non-zero exit status 234.
-FAILED jobs/falling-into-you-52-cinematic-last-song.json
++ ffmpeg -y -v error -i work_falling-into-you-52-cinematic-last-song/video.mp4 -ss 129.6 -t 31.599999999999998 -i tools/falling-into-you/Falling_Into_You.flac -filter_complex [1:a]afade=t=in:d=0.15,afade=t=out:st=30.999999999999996:d=0.6[a] -map 0:v -map [a] -t 31.599999999999998 -c:v libx264 -preset 
+done falling-into-you-52-cinematic-last-song
