@@ -1,0 +1,39 @@
+{
+ "name": "falling-into-you-52-cinematic-last-song",
+ "cache": "falling-into-you-52-cinematic-last-song",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 129.6,
+ "xfade": 0.8,
+ "grain": 4,
+ "grade": "eq=contrast=1.05:saturation=0.95:gamma=0.97,colorbalance=rs=0.02:bs=-0.02",
+ "clips": [
+  {
+   "fal_scene": "Epic night shot of a gigantic open-air concert crowd holding thousands of phone flashlights like stars, he stands small and alone in a single white spotlight on the distant stage, haze, slow aerial push-in. Slow smooth cinematic camera movement, natural realistic motion, film look.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Backstage: he walks slowly down a dark concrete corridor toward a bright stage light at the end, the roar of the crowd ahead, camera follows from behind, moody. Slow smooth cinematic camera movement, natural realistic motion, film look.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "RAW: a young woman with long dark hair in a dense concert crowd at night holding up her phone flashlight, eyes glistening with tears, warm stage light on her face, slow push-in close-up. Slow smooth cinematic camera movement, natural realistic motion, film look.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Close-up: he sings emotionally into a handheld microphone with eyes closed under warm golden stage light, tiny dust and haze in the beam, phone lights blurred behind. Slow smooth cinematic camera movement, natural realistic motion, film look.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "RAW: in a night concert crowd a young man gently takes a young woman's hand, she leans her head on his shoulder, phone flashlights all around, warm golden light, intimate medium shot. Slow smooth cinematic camera movement, natural realistic motion, film look.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "At the edge of the stage he kneels down and reaches his hand toward a crying girl in the front row whose fingertips touch his hand, spotlight, crowd lights behind. Slow smooth cinematic camera movement, natural realistic motion, film look.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Seen from behind him on the stage: he stands still with the microphone lowered facing an endless sea of phone flashlights, blue haze and light beams, slow pull-back wide shot. Slow smooth cinematic camera movement, natural realistic motion, film look.",
+   "dur": 5.2
+  }
+ ]
+}
