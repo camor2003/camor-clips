@@ -53,3 +53,12 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 ## Update 2026-12-08
 - A/B song section: chorus-2 (133.3) 62/29/16% vs final post-chorus (224.5) 68/26/4% at s1/s2/s3 -> chorus holds 4x better at s3. Keep song_start 133.3 only.
 - Best format remains single continuous shot, face turns/looks into camera (Dec 7: 64/32/19%, 5.6% complete).
+
+## NEW FORMAT from 2026-12-18 (user-approved, old formats retired)
+- AI cinematic story videos with the user's character CAMOR (reference tools/aichar/master.jpg).
+- fal.ai: stills nano-banana/edit (ref), video hailuo-02 6s; RAW: scenes for crowd/fans without CAMOR (flux/dev).
+- 7 scenes x 5.2 s, xfade 0.8 s (smooth dissolves, NO hard cuts), ~32 s, slow camera motion, NO text on video.
+- Song 129.6 -> chorus (I never knew… → I'll keep falling into you). Grain 4, soft warm grade.
+- Story = small emotional event at a huge concert (fan, couple, child, proposal, backstage walk). Captions short, no "out now".
+- Cost ≈ $2.5–3 per video; fal Starter $20/month → ~1 video every 2–3 days unless budget raised.
+- Clips cached in clipcache/<job>/ (re-render free). Do NOT post 50/51 (old style with subtitles).
