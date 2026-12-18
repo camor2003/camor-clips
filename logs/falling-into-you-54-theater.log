@@ -1,0 +1,23 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a packed dark movie theater, hundreds of people in red velvet seats staring up at the giant glowing screen in awe, faces lit blue by the screen, some covering their mouths, slow push-in from the front. Slow sm
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-54-theater/src0.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-54-theater/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fallin
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py He appears huge on a giant cinema screen singing into a microphone under golden stage light, seen from the back of a dark packed movie theater with audience silhouettes in the foreground. Slow smooth cinematic came
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-54-theater/src1.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-54-theater/src1 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fallin
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: close-up of a young woman in a dark movie theater seat crying while watching the screen, hand over her mouth, tears glistening in the screen light, people beside her raising phone flashlights. Slow smooth cine
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-54-theater/src2.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-54-theater/src2 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fallin
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: the whole movie theater audience stands up cheering and waving phone flashlights toward the giant screen, some people hugging and crying, wide shot from the side. Slow smooth cinematic camera movement, realist
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-54-theater/src3.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-54-theater/src3 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fallin
++ ffmpeg -y -v error -i work_falling-into-you-54-theater/seg0.mp4 -i work_falling-into-you-54-theater/seg1.mp4 -i work_falling-into-you-54-theater/seg2.mp4 -i work_falling-into-you-54-theater/seg3.mp4 -filter_complex [0:v][1:v]xfade=transition=fade:duration=0.8:offset=4.400[x1];[x1][2:v]xfade=transiti
++ ffmpeg -y -v error -i work_falling-into-you-54-theater/video.mp4 -ss 132.6 -t 18.4 -i tools/falling-into-you/Falling_Into_You.flac -filter_complex [1:a]afade=t=in:d=0.15,afade=t=out:st=17.799999999999997:d=0.6[a] -map 0:v -map [a] -t 18.4 -c:v libx264 -preset medium -crf 20 -maxrate 12M -bufsize 24M
+done falling-into-you-54-theater
