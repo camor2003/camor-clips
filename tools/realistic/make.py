@@ -21,12 +21,16 @@ def run(cmd):
 segs = []
 for i, c in enumerate(job['clips']):
     src = f'{work}/src{i}'
+    cache = os.path.join('clipcache', job.get('cache', job['name']), f'src{i}.mp4')
+    if not os.path.exists(src) and os.path.exists(cache) and (c.get('fal_scene') or c.get('hf_scene')):
+        import shutil; shutil.copy(cache, src); print('cached', cache, flush=True)
     if not os.path.exists(src) and c.get('hf_scene'):
         run(['python', os.path.join(ROOT, '..', 'aichar', 'hf_gen.py'), c['hf_scene'], str(c.get('seed', 2003)), str(c['dur']), src + '.mp4'])
         os.rename(src + '.mp4', src)
     if not os.path.exists(src) and c.get('fal_scene'):
         run(['python', os.path.join(ROOT, '..', 'aichar', 'fal_gen.py'), c['fal_scene'], str(c['dur']), src + '.mp4'])
         os.rename(src + '.mp4', src)
+        import shutil; os.makedirs(os.path.dirname(cache), exist_ok=True); shutil.copy(src, cache)
     if not os.path.exists(src) and c.get('ai_prompt'):
         run(['python', os.path.join(ROOT, '..', 'aichar', 'gen.py'), c['ai_prompt'], str(c.get('seed', 7)),
              str(c['dur']), src + '.mp4', c.get('motion', 'in')]); os.rename(src + '.mp4', src)
@@ -36,14 +40,25 @@ for i, c in enumerate(job['clips']):
     out = f'{work}/seg{i}.mp4'
     grade = job.get('grade', 'eq=contrast=1.06:saturation=1.12:gamma=0.96')
     vf = (f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},'
-          f'{grade},vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p')
+          f'{grade},vignette=PI/4.5,noise=alls={job.get("grain", 7)}:allf=t,format=yuv420p')
     run(['ffmpeg', '-y', '-v', 'error', '-ss', str(c.get('start', 0)), '-t', str(c['dur']), '-i', src,
          '-an', '-vf', vf, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', out])
     segs.append(out)
-with open(f'{work}/list.txt', 'w') as f:
-    for s in segs: f.write(f"file '{os.path.abspath(s)}'\n")
-run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{work}/list.txt', '-c', 'copy', f'{work}/video.mp4'])
-total = sum(c['dur'] for c in job['clips'])
+XF = float(job.get('xfade', 0))
+if XF > 0 and len(segs) > 1:
+    ins = []; [ins.extend(['-i', s_]) for s_ in segs]
+    fcx = []; prev = '[0:v]'; off = 0.0
+    for i in range(1, len(segs)):
+        off += job['clips'][i-1]['dur'] - XF
+        fcx.append(f"{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]"); prev = f'[x{i}]'
+    run(['ffmpeg', '-y', '-v', 'error', *ins, '-filter_complex', ';'.join(fcx), '-map', prev,
+         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', f'{work}/video.mp4'])
+    total = sum(c['dur'] for c in job['clips']) - XF * (len(segs) - 1)
+else:
+    with open(f'{work}/list.txt', 'w') as f:
+        for s_ in segs: f.write(f"file '{os.path.abspath(s_)}'\n")
+    run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{work}/list.txt', '-c', 'copy', f'{work}/video.mp4'])
+    total = sum(c['dur'] for c in job['clips'])
 
 # 2. lyric overlays
 def text_png(text, path, big=False):
