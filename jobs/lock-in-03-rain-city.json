@@ -1,0 +1,23 @@
+{
+ "name": "lock-in-03-rain-city",
+ "cache": "lock-in-03-rain-city",
+ "song": "tools/lock-in/Lock_In.flac",
+ "song_start": 48.8,
+ "xfade": 0.8,
+ "grain": 4,
+ "grade": "eq=contrast=1.08:saturation=1.0:gamma=0.96",
+ "clips": [
+  {
+   "fal_scene": "Close-up on a rainy rooftop at night: rain drops falling, blurred red and blue city neon behind him, he slowly lifts his head and stares straight into the camera. Slow smooth cinematic camera movement, realistic, night rain, wet reflections, dark moody film look like a music video.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "He walks slowly toward the camera down a wet neon-lit city street at night in heavy rain, steam rising from the ground, red and blue reflections on the asphalt, headphones around his neck. Slow smooth cinematic camera movement, realistic, night rain, wet reflections, dark moody film look like a music video.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Low-angle wide shot: he stands alone at the edge of a rooftop in the rain facing a huge city skyline glowing red and blue, a flash of lightning in the clouds, his jacket moving in the wind. Slow smooth cinematic camera movement, realistic, night rain, wet reflections, dark moody film look like a music video.",
+   "dur": 5.2
+  }
+ ]
+}
