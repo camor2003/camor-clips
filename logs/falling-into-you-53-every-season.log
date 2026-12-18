@@ -1,0 +1,25 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Winter night, close-up: he and a young woman with long dark wavy hair wearing a cream wool coat stand face to face under heavy falling snow on a city street with warm string lights, she laughs and touches his cheek
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-53-every-season/src0.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-53-every-season/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.04:saturation=1.0:gamma=0.98,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fa
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Spring golden hour: he and a young woman with long dark wavy hair wearing a cream wool coat walk slowly hand in hand under blooming pink cherry blossom trees, petals falling around them, she looks back at him smili
+fal: fal-ai/nano-banana/edit
+  failed: HTTP Error 500: Internal Server Error {"detail":[{"loc":["body"],"msg":"Downstream service error","type":"downstream_service_error","url":"https://docs.fal.ai/errors#downstream_service_error","input":{"prompt":"Keep exactly the same young man from the reference image: same face, short dark curly hair with skin fade, black cloth face mask over nose and mouth, black headphones around neck, silver chain, black bomber jacket, black cargo 
+fal: fal-ai/flux-pro/kontext
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-53-every-season/src1.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-53-every-season/src1 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.04:saturation=1.0:gamma=0.98,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fa
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Summer sunset on a city rooftop: he and a young woman with long dark wavy hair wearing a cream wool coat slow dance together, warm orange sky and city lights behind them, her head on his shoulder. Slow smooth cinem
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-53-every-season/src2.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-53-every-season/src2 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.04:saturation=1.0:gamma=0.98,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fa
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Autumn night in the rain: he holds a black umbrella over a young woman with long dark wavy hair wearing a cream wool coat on a street covered in orange leaves, neon reflections on wet asphalt, she leans into his ch
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-53-every-season/src3.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_falling-into-you-53-every-season/src3 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.04:saturation=1.0:gamma=0.98,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_fa
++ ffmpeg -y -v error -i work_falling-into-you-53-every-season/seg0.mp4 -i work_falling-into-you-53-every-season/seg1.mp4 -i work_falling-into-you-53-every-season/seg2.mp4 -i work_falling-into-you-53-every-season/seg3.mp4 -filter_complex [0:v][1:v]xfade=transition=fade:duration=0.8:offset=4.400[x1];[x1
++ ffmpeg -y -v error -i work_falling-into-you-53-every-season/video.mp4 -ss 132.6 -t 18.4 -i tools/falling-into-you/Falling_Into_You.flac -filter_complex [1:a]afade=t=in:d=0.15,afade=t=out:st=17.799999999999997:d=0.6[a] -map 0:v -map [a] -t 18.4 -c:v libx264 -preset medium -crf 20 -maxrate 12M -bufsiz
+done falling-into-you-53-every-season
