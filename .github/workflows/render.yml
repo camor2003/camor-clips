@@ -18,7 +18,7 @@ jobs:
           for f in tools/*/*.flac; do
             d=$(dirname "$f"); [ -f "$d/lines.json" ] && continue; [ -f "$d/lyrics.txt" ] && continue
             pip install -q stable-ts demucs soundfile
-            python tools/align/transcribe.py "$f" "$d/lines.json" || true
+            mkdir -p logs; python tools/align/transcribe.py "$f" "$d/lines.json" > "logs/transcribe-$(basename $d).log" 2>&1 || echo FAILED >> "logs/transcribe-$(basename $d).log"
           done
       - name: align lyrics (once)
         run: |
