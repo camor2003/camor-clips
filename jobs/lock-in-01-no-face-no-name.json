@@ -1,0 +1,39 @@
+{
+ "name": "lock-in-01-no-face-no-name",
+ "cache": "lock-in-01-no-face-no-name",
+ "song": "tools/lock-in/Lock_In.flac",
+ "song_start": 40.6,
+ "xfade": 0.8,
+ "grain": 5,
+ "grade": "eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03",
+ "clips": [
+  {
+   "fal_scene": "He walks slowly into a dark empty room as the lights go low, a single red backlight behind him casts his huge shadow on the concrete wall, camera slowly pushes in. Slow smooth cinematic camera movement, natural realistic motion, dark moody film look, deep red and black color palette.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "RAW: a night subway car full of young people wearing earbuds, all of them slowly raise their heads and look up at the same moment as if they hear something, red interior light flickering. Slow smooth cinematic camera movement, natural realistic motion, dark moody film look, deep red and black color palette.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Extreme close-up: he looks straight into the camera, black cloth mask, headphones around his neck, red rim light on his curly hair, slow push-in on his eyes. Slow smooth cinematic camera movement, natural realistic motion, dark moody film look, deep red and black color palette.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "RAW: a busy city street at night where giant digital billboards glitch and show a mysterious black face mask silhouette, people stop and film it with their phones, red neon reflections on wet asphalt. Slow smooth cinematic camera movement, natural realistic motion, dark moody film look, deep red and black color palette.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "He stands on the edge of a rooftop at night in cold wind, red city lights far below, his bomber jacket moving in the wind, slow orbit around him. Slow smooth cinematic camera movement, natural realistic motion, dark moody film look, deep red and black color palette.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "RAW: a packed dark underground club, hundreds of young people jumping together on the bass drop under red strobe lights and haze, phones raised, seen from above. Slow smooth cinematic camera movement, natural realistic motion, dark moody film look, deep red and black color palette.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "He stands still in front of the jumping club crowd under red strobe light and slowly raises his head toward the camera, haze, silhouettes behind him, slow push-in. Slow smooth cinematic camera movement, natural realistic motion, dark moody film look, deep red and black color palette.",
+   "dur": 5.2
+  }
+ ]
+}
