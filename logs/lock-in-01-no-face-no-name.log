@@ -1,0 +1,40 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py He walks slowly into a dark empty room as the lights go low, a single red backlight behind him casts his huge shadow on the concrete wall, camera slowly pushes in. Slow smooth cinematic camera movement, natural rea
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-01-no-face-no-name/src0.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-01-no-face-no-name/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03,vignette=PI/4.5,noise=alls=5:allf=t,format=yuv420p -c:v libx264 -
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a night subway car full of young people wearing earbuds, all of them slowly raise their heads and look up at the same moment as if they hear something, red interior light flickering. Slow smooth cinematic came
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-01-no-face-no-name/src1.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-01-no-face-no-name/src1 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03,vignette=PI/4.5,noise=alls=5:allf=t,format=yuv420p -c:v libx264 -
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Extreme close-up: he looks straight into the camera, black cloth mask, headphones around his neck, red rim light on his curly hair, slow push-in on his eyes. Slow smooth cinematic camera movement, natural realistic
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-01-no-face-no-name/src2.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-01-no-face-no-name/src2 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03,vignette=PI/4.5,noise=alls=5:allf=t,format=yuv420p -c:v libx264 -
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a busy city street at night where giant digital billboards glitch and show a mysterious black face mask silhouette, people stop and film it with their phones, red neon reflections on wet asphalt. Slow smooth c
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-01-no-face-no-name/src3.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-01-no-face-no-name/src3 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03,vignette=PI/4.5,noise=alls=5:allf=t,format=yuv420p -c:v libx264 -
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py He stands on the edge of a rooftop at night in cold wind, red city lights far below, his bomber jacket moving in the wind, slow orbit around him. Slow smooth cinematic camera movement, natural realistic motion, dar
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-01-no-face-no-name/src4.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-01-no-face-no-name/src4 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03,vignette=PI/4.5,noise=alls=5:allf=t,format=yuv420p -c:v libx264 -
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a packed dark underground club, hundreds of young people jumping together on the bass drop under red strobe lights and haze, phones raised, seen from above. Slow smooth cinematic camera movement, natural reali
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-01-no-face-no-name/src5.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-01-no-face-no-name/src5 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03,vignette=PI/4.5,noise=alls=5:allf=t,format=yuv420p -c:v libx264 -
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py He stands still in front of the jumping club crowd under red strobe light and slowly raises his head toward the camera, haze, silhouettes behind him, slow push-in. Slow smooth cinematic camera movement, natural rea
+fal: fal-ai/nano-banana/edit
+  failed: HTTP Error 422: Unprocessable Entity {"detail":[{"loc":["body"],"msg":"The model did not generate the expected output for this prompt. This may occur for several reasons, including unsafe content, a prompt that is incompatible with the selected media type (e.g., prompting an image model to generate audio), references to missing attachments, or other cases where the input cannot be processed as the requested output type. Please review
+fal: fal-ai/flux-pro/kontext
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-01-no-face-no-name/src6.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-01-no-face-no-name/src6 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.1:saturation=1.0:gamma=0.95,colorbalance=rs=0.05:bs=-0.02:rm=0.03,vignette=PI/4.5,noise=alls=5:allf=t,format=yuv420p -c:v libx264 -
++ ffmpeg -y -v error -i work_lock-in-01-no-face-no-name/seg0.mp4 -i work_lock-in-01-no-face-no-name/seg1.mp4 -i work_lock-in-01-no-face-no-name/seg2.mp4 -i work_lock-in-01-no-face-no-name/seg3.mp4 -i work_lock-in-01-no-face-no-name/seg4.mp4 -i work_lock-in-01-no-face-no-name/seg5.mp4 -i work_lock-in-0
++ ffmpeg -y -v error -i work_lock-in-01-no-face-no-name/video.mp4 -ss 40.6 -t 31.599999999999998 -i tools/lock-in/Lock_In.flac -filter_complex [1:a]afade=t=in:d=0.15,afade=t=out:st=30.999999999999996:d=0.6[a] -map 0:v -map [a] -t 31.599999999999998 -c:v libx264 -preset medium -crf 20 -maxrate 12M -buf
+done lock-in-01-no-face-no-name
