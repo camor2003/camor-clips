@@ -62,3 +62,9 @@ Posting times: start with Metricool best times (10:00 / 18:00 Europe/Berlin), al
 - Story = small emotional event at a huge concert (fan, couple, child, proposal, backstage walk). Captions short, no "out now".
 - Cost ≈ $2.5–3 per video; fal Starter $20/month → ~1 video every 2–3 days unless budget raised.
 - Clips cached in clipcache/<job>/ (re-render free). Do NOT post 50/51 (old style with subtitles).
+
+## 2026-12-18 evening learnings
+- 52 (32 s cinematic, slow wide opening): 238 views, avg 2.0 s, 0% full watch → viewers still leave at ~2 s; slow openings lose them.
+- Lock In 01 (dark red): avg 2.9 s (best ever), first share ever.
+- Change: start on the strongest close-up/emotional moment, song starts right on the vocal hook, 4 scenes (~18 s) → higher completion and ~$1.3/video (fits budget ~1/day).
+- Test: night slot 03:00 (Dec 16 night post = 762 views).

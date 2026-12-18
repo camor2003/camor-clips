@@ -1,0 +1,27 @@
+{
+ "name": "falling-into-you-53-every-season",
+ "cache": "falling-into-you-53-every-season",
+ "song": "tools/falling-into-you/Falling_Into_You.flac",
+ "song_start": 132.6,
+ "xfade": 0.8,
+ "grain": 4,
+ "grade": "eq=contrast=1.04:saturation=1.0:gamma=0.98",
+ "clips": [
+  {
+   "fal_scene": "Winter night, close-up: he and a young woman with long dark wavy hair wearing a cream wool coat stand face to face under heavy falling snow on a city street with warm string lights, she laughs and touches his cheek, snowflakes in her hair. Slow smooth cinematic camera movement, natural realistic motion, romantic film look, shallow depth of field.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Spring golden hour: he and a young woman with long dark wavy hair wearing a cream wool coat walk slowly hand in hand under blooming pink cherry blossom trees, petals falling around them, she looks back at him smiling. Slow smooth cinematic camera movement, natural realistic motion, romantic film look, shallow depth of field.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Summer sunset on a city rooftop: he and a young woman with long dark wavy hair wearing a cream wool coat slow dance together, warm orange sky and city lights behind them, her head on his shoulder. Slow smooth cinematic camera movement, natural realistic motion, romantic film look, shallow depth of field.",
+   "dur": 5.2
+  },
+  {
+   "fal_scene": "Autumn night in the rain: he holds a black umbrella over a young woman with long dark wavy hair wearing a cream wool coat on a street covered in orange leaves, neon reflections on wet asphalt, she leans into his chest, he looks down at her. Slow smooth cinematic camera movement, natural realistic motion, romantic film look, shallow depth of field.",
+   "dur": 5.2
+  }
+ ]
+}
