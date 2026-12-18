@@ -1,0 +1,48 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py He sings on a big open-air stage at night in front of a huge crowd holding phone flashlights, warm golden stage lights and light rain, epic wide shot from the crowd 3.2 work_falling-into-you-51-story-proposal/src0.
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src0.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a young man with short brown hair in a packed night concert crowd nervously holding a small open red ring box behind his back, phone lights all around, warm stage light, cinematic close-up 3.2 work_falling-int
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src1.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src1 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Close-up: he sings into a handheld microphone on stage and looks down toward the front of the crowd, warm golden light, rain drops glittering in the beams 3.2 work_falling-into-you-51-story-proposal/src2.mp4
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src2.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src2 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: in a night concert crowd a young man with short brown hair kneels down on one knee in front of a young woman with curly blonde hair, holding an open ring box, people around raising phones and filming, warm sta
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src3.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src3 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: close-up of a young woman with curly blonde hair at a night concert covering her mouth with both hands, tears in her eyes, shocked and happy, phone lights bokeh behind 3.2 work_falling-into-you-51-story-propos
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src4.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src4 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py On stage he stops singing and points toward the couple in the crowd with one hand, the crowd lights up around him, medium shot 3.2 work_falling-into-you-51-story-proposal/src5.mp4
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src5.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src5 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: a young woman with curly blonde hair hugs a young man with short brown hair in a cheering concert crowd at night, confetti falling, phones filming them, emotional 3.2 work_falling-into-you-51-story-proposal/sr
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src6.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src6 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py RAW: two older women in a concert crowd crying and smiling, holding phone flashlights, golden stage light, emotional close-up 3.2 work_falling-into-you-51-story-proposal/src7.mp4
+fal: fal-ai/flux/dev
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src7.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src7 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Seen from behind him on stage: he raises one hand toward a gigantic crowd waving thousands of phone flashlights, golden confetti in the air, light rain, epic wide shot 3.2 work_falling-into-you-51-story-proposal/sr
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_falling-into-you-51-story-proposal/src8.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 3.2 -i work_falling-into-you-51-story-proposal/src8 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.06:saturation=1.12:gamma=0.96,vignette=PI/4.5,noise=alls=7:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work
++ ffmpeg -y -v error -f concat -safe 0 -i work_falling-into-you-51-story-proposal/list.txt -c copy work_falling-into-you-51-story-proposal/video.mp4
++ ffmpeg -y -v error -i work_falling-into-you-51-story-proposal/video.mp4 -loop 1 -t 2.5300000000000002 -i work_falling-into-you-51-story-proposal/t0.png -loop 1 -t 2.37 -i work_falling-into-you-51-story-proposal/t1.png -loop 1 -t 3.1899999999999995 -i work_falling-into-you-51-story-proposal/t2.png -l
+done falling-into-you-51-story-proposal
