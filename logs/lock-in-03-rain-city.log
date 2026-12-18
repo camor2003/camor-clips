@@ -1,0 +1,18 @@
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Close-up on a rainy rooftop at night: rain drops falling, blurred red and blue city neon behind him, he slowly lifts his head and stares straight into the camera. Slow smooth cinematic camera movement, realistic, n
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-03-rain-city/src0.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-03-rain-city/src0 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.08:saturation=1.0:gamma=0.96,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_lock-in-03-rai
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py He walks slowly toward the camera down a wet neon-lit city street at night in heavy rain, steam rising from the ground, red and blue reflections on the asphalt, headphones around his neck. Slow smooth cinematic cam
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-03-rain-city/src1.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-03-rain-city/src1 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.08:saturation=1.0:gamma=0.96,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_lock-in-03-rai
++ python /home/runner/work/camor-clips/camor-clips/tools/realistic/../aichar/fal_gen.py Low-angle wide shot: he stands alone at the edge of a rooftop in the rain facing a huge city skyline glowing red and blue, a flash of lightning in the clouds, his jacket moving in the wind. Slow smooth cinematic ca
+fal: fal-ai/nano-banana/edit
+fal: fal-ai/minimax/hailuo-02/standard/image-to-video
+ok work_lock-in-03-rain-city/src2.mp4 src 5.875 stretch 1.0
++ ffmpeg -y -v error -ss 0 -t 5.2 -i work_lock-in-03-rain-city/src2 -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,eq=contrast=1.08:saturation=1.0:gamma=0.96,vignette=PI/4.5,noise=alls=4:allf=t,format=yuv420p -c:v libx264 -preset veryfast -crf 18 work_lock-in-03-rai
++ ffmpeg -y -v error -i work_lock-in-03-rain-city/seg0.mp4 -i work_lock-in-03-rain-city/seg1.mp4 -i work_lock-in-03-rain-city/seg2.mp4 -filter_complex [0:v][1:v]xfade=transition=fade:duration=0.8:offset=4.400[x1];[x1][2:v]xfade=transition=fade:duration=0.8:offset=8.800[x2] -map [x2] -c:v libx264 -pres
++ ffmpeg -y -v error -i work_lock-in-03-rain-city/video.mp4 -ss 48.8 -t 14.000000000000002 -i tools/lock-in/Lock_In.flac -filter_complex [1:a]afade=t=in:d=0.15,afade=t=out:st=13.400000000000002:d=0.6[a] -map 0:v -map [a] -t 14.000000000000002 -c:v libx264 -preset medium -crf 20 -maxrate 12M -bufsize 2
+done lock-in-03-rain-city
