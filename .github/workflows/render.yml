@@ -62,7 +62,8 @@ jobs:
           git config user.name "clip-bot"
           git config user.email "clip-bot@users.noreply.github.com"
           mkdir -p /tmp/out /tmp/cov && cp *.mp4 /tmp/out/ 2>/dev/null || true; cp tools/aichar/master.jpg /tmp/master.jpg 2>/dev/null || true; for d in work_*; do cp $d/*.still.jpg /tmp/cov/ 2>/dev/null || true; done; cp covers/*.jpg /tmp/cov/ 2>/dev/null || true; cp -r logs /tmp/logs 2>/dev/null || true; cp -r portraits /tmp/portraits 2>/dev/null || true; cp -r clipcache /tmp/clipcache 2>/dev/null || true; mkdir -p /tmp/lines; for f in tools/*/lines.json; do d=$(basename $(dirname $f)); cp $f /tmp/lines/$d.json; done
-          git fetch -q origin falling-into-you && git reset -q --hard origin/falling-into-you
+          for t in 1 2 3 4 5 6 7 8; do git fetch -q origin falling-into-you && break; sleep 30; done
+          git reset -q --hard origin/falling-into-you
           for f in /tmp/out/*.mp4; do [ -f "$(basename $f)" ] || cp "$f" .; done
           mkdir -p covers; for f in /tmp/cov/*.jpg; do [ -f "$f" ] || continue; [ -f "covers/$(basename $f)" ] || cp "$f" covers/; done
           [ -f /tmp/master.jpg ] && [ ! -f tools/aichar/master.jpg ] && cp /tmp/master.jpg tools/aichar/master.jpg
@@ -74,4 +75,4 @@ jobs:
           git add *.mp4 covers tools/aichar/master.jpg 2>/dev/null || git add *.mp4 covers || true
           git diff --cached --quiet && exit 0
           git commit -m "Render clips"
-          git push origin HEAD:falling-into-you
+          for t in 1 2 3 4 5 6 7 8; do git push origin HEAD:falling-into-you && break; sleep 30; git pull -q --rebase origin falling-into-you || true; done
