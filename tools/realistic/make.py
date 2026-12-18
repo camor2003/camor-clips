@@ -117,7 +117,7 @@ for k, ln in enumerate(lines_all):
 n = len(lines_all) + 1
 inputs += ['-ss', str(job['song_start']), '-t', str(total), '-i', job['song']]
 fc.append(f"[{n}:a]afade=t=in:d=0.15,afade=t=out:st={total-0.6}:d=0.6[a]")
-run(['ffmpeg', '-y', '-v', 'error', *inputs, '-filter_complex', ';'.join(fc), '-map', last, '-map', '[a]',
+run(['ffmpeg', '-y', '-v', 'error', *inputs, '-filter_complex', ';'.join(fc), '-map', ('0:v' if last == '[0:v]' else last), '-map', '[a]',
      '-t', str(total), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '12M', '-bufsize', '24M',
      '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', f"{job['name']}.mp4"])
 print('done', job['name'])
